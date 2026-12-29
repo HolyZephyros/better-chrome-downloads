@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "下载内容" },
+  "extShortName": { "message": "下载" },
+  "extDescription": { "message": "原汁原味的 Chrome Material 3 下载管理器：一键复制链接、智能筛选与全面控制。" },
+  "actionDefaultTitle": { "message": "下载内容 (Alt+J)" },
+  "cmdOpenPopup": { "message": "打开最近下载弹窗" },
+  "cmdOpenFullManager": { "message": "在新标签页中打开完整下载记录" },
+
+  "ctxDownloadLink": { "message": "下载链接" },
+  "ctxOpenFullManager": { "message": "显示完整下载记录" },
+  "ctxOpenDefaultFolder": { "message": "打开下载文件夹" },
+
+  "notifCompleteTitle": { "message": "下载完成" },
+  "notifFailedTitle": { "message": "下载失败" },
+  "notifDangerTitle": { "message": "安全警告" },
+  "notifDangerBody": {
+    "message": "$NAME$ — 需要操作",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "下载文件" },
+
+  "popupTitle": { "message": "最近下载" },
+  "tabTitle": { "message": "下载内容" },
+  "btnSearchFilterTitle": { "message": "搜索和筛选" },
+  "btnNewDownloadTitle": { "message": "通过链接新建下载" },
+  "btnNewDownload": { "message": "新建下载" },
+  "btnMoreActionsTitle": { "message": "更多操作" },
+  "btnCloseTitle": { "message": "关闭" },
+  "btnOpenFolderTitle": { "message": "打开下载文件夹" },
+  "btnClearSearchTitle": { "message": "清除搜索" },
+  "searchPlaceholder": { "message": "搜索下载内容" },
+  "btnShowAllHistory": { "message": "显示完整下载记录" },
+  "btnSelectModeTitle": { "message": "多选" },
+
+  "activeCountSingle": { "message": "1 个下载正在进行" },
+  "activeCountMulti": {
+    "message": "$COUNT$ 个下载正在进行",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "全部暂停" },
+  "btnResumeAll": { "message": "全部继续" },
+  "btnCancelAll": { "message": "全部取消" },
+
+  "catAll": { "message": "全部" },
+  "catActive": { "message": "进行中" },
+  "catFailed": { "message": "失败" },
+  "catMissing": { "message": "已删除" },
+  "catArchive": { "message": "压缩包" },
+  "catApp": { "message": "应用" },
+  "catMedia": { "message": "媒体" },
+  "catImage": { "message": "图片" },
+  "catDoc": { "message": "文档" },
+  "catOther": { "message": "其他" },
+
+  "sortLabel": { "message": "排序" },
+  "sortDateDesc": { "message": "最新" },
+  "sortDateAsc": { "message": "最早" },
+  "sortSizeDesc": { "message": "最大" },
+  "sortSizeAsc": { "message": "最小" },
+  "sortNameAsc": { "message": "名称 (A–Z)" },
+
+  "selectedCount": {
+    "message": "已选 $COUNT$ 项",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "全选" },
+  "btnClearSelection": { "message": "取消全选" },
+  "btnCopySelectedLinks": { "message": "复制链接" },
+  "btnRemoveSelected": { "message": "从列表中移除" },
+  "btnExportSelected": { "message": "导出" },
+
+  "newDlHeading": { "message": "通过链接下载" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip（每行一个链接）" },
+  "newDlFilenamePlaceholder": { "message": "可选文件名（仅单个链接）" },
+  "newDlFilenameDisabledMulti": { "message": "多个链接时自动命名" },
+  "btnStartDownload": { "message": "下载" },
+
+  "menuOpenFolder": { "message": "打开下载文件夹" },
+  "menuToggleSelect": { "message": "多选" },
+  "menuExitSelect": { "message": "退出多选" },
+  "menuExportUrls": { "message": "导出链接 (.txt)" },
+  "menuExportCsv": { "message": "导出记录 (.csv)" },
+  "menuCleanCompleted": { "message": "清除已完成记录" },
+  "menuCleanMissing": { "message": "清除已删除文件记录" },
+  "menuCleanFailed": { "message": "清除已取消和失败记录" },
+  "menuCleanAll": { "message": "清空全部" },
+  "menuSettings": { "message": "设置" },
+
+  "itemPause": { "message": "暂停" },
+  "itemResume": { "message": "继续" },
+  "itemCancel": { "message": "取消" },
+  "itemKeepDanger": { "message": "保留危险文件" },
+  "itemKeepShort": { "message": "保留" },
+  "itemDiscardShort": { "message": "舍弃" },
+  "itemOpenFile": { "message": "打开文件" },
+  "itemShowFolder": { "message": "在文件夹中显示" },
+  "itemCopyUrl": { "message": "复制下载链接" },
+  "itemCopyDirectUrl": { "message": "复制重定向链接 (CDN)" },
+  "itemCopyReferrer": { "message": "复制来源页面链接" },
+  "itemOpenReferrer": { "message": "在新标签页打开来源页面" },
+  "itemCopyPath": { "message": "复制文件路径" },
+  "itemRetry": { "message": "重新下载" },
+  "itemErase": { "message": "从列表中移除" },
+  "itemDeleteDisk": { "message": "从磁盘删除文件" },
+
+  "emptyDefault": { "message": "您下载的文件会显示在这里" },
+  "emptyFiltered": { "message": "没有符合条件的下载记录" },
+  "groupInProgress": { "message": "进行中" },
+  "groupToday": { "message": "今天" },
+  "groupYesterday": { "message": "昨天" },
+  "groupOlder": { "message": "更早" },
+
+  "statusScanning": { "message": "正在进行安全扫描…" },
+  "statusActionRequired": { "message": "未经验证或可能存在风险的文件" },
+  "statusBlocked": { "message": "出于安全原因已拦截" },
+  "statusPaused": { "message": "已暂停" },
+  "statusVerifying": { "message": "正在验证…" },
+  "statusDeleted": { "message": "已删除" },
+  "statusCompleted": { "message": "已完成" },
+  "statusFailed": { "message": "失败" },
+  "statusDownloading": { "message": "正在下载…" },
+
+  "etaSeconds": {
+    "message": "剩余 $SECONDS$ 秒",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "剩余 $MINUTES$ 分钟",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "剩余 $HOURS$ 小时",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "剩余 $HOURS$ 小时 $MINUTES$ 分钟",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/秒",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "浏览器数据" },
+  "hostData": { "message": "数据链接" },
+  "sourceFallback": { "message": "来源" },
+
+  "tooltipCopyUrl": {
+    "message": "点击复制下载链接：\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "来源页面：$REFERRER$\n• 点击：复制来源链接\n• Shift+点击：打开页面",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "加载更多（剩余 $COUNT$ 项）",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "还有 $COUNT$ 项 — 查看完整记录",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "共 $COUNT$ 项",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "共 $COUNT$ 项 • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "已取消" },
+  "errUserShutdown": { "message": "因关闭而中断" },
+  "errNetworkFailed": { "message": "网络错误" },
+  "errNetworkTimeout": { "message": "网络超时" },
+  "errNetworkDisconnected": { "message": "连接已断开" },
+  "errNetworkServerDown": { "message": "无法连接服务器" },
+  "errServerFailed": { "message": "服务器错误" },
+  "errServerNoRange": { "message": "无法断点续传" },
+  "errServerBadContent": { "message": "找不到文件" },
+  "errServerUnauthorized": { "message": "需要身份验证" },
+  "errServerForbidden": { "message": "禁止访问" },
+  "errFileNoSpace": { "message": "磁盘空间不足" },
+  "errFileAccessDenied": { "message": "访问被拒绝" },
+  "errFileBlocked": { "message": "已被 Chrome 拦截" },
+  "errFileSecurityCheckFailed": { "message": "安全检查失败" },
+  "errFileVirusInfected": { "message": "检测到病毒" },
+
+  "dialogCancel": { "message": "取消" },
+  "dialogDeleteTitle": { "message": "从磁盘删除此文件？" },
+  "dialogDeleteBody": {
+    "message": "“$NAME$”将从您的电脑中永久删除。",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "删除" },
+  "dialogCleanAllTitle": { "message": "清空所有下载记录？" },
+  "dialogCleanAllBody": {
+    "message": "所有已完成和失败的记录（共 $COUNT$ 项）将从列表中移除，电脑上的文件不会被删除。",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "清空全部" },
+  "dialogCancelAllTitle": { "message": "取消所有进行中的下载？" },
+  "dialogCancelAllBody": {
+    "message": "将取消 $COUNT$ 个正在进行的下载。",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "全部取消" },
+
+  "settingsTitle": { "message": "下载设置" },
+  "settingHideNativeTitle": { "message": "隐藏 Chrome 默认下载气泡" },
+  "settingHideNativeDesc": { "message": "仅使用此下载管理器" },
+  "settingOpenPopupOnCompleteTitle": { "message": "下载完成后自动打开弹窗" },
+  "settingOpenPopupOnCompleteDesc": { "message": "当 Chrome 处于活动状态时自动弹出" },
+  "settingShowBadgeTitle": { "message": "在工具栏图标上显示进度百分比" },
+  "settingShowBadgeDesc": { "message": "下载时实时显示百分比徽标" },
+  "settingNotifyCompleteTitle": { "message": "下载完成时发送通知" },
+  "settingNotifyCompleteDesc": { "message": "显示桌面系统通知" },
+  "settingNotifyErrorTitle": { "message": "出错或出现安全警告时通知" },
+  "settingNotifyErrorDesc": { "message": "下载失败或需要确认时发出提醒" },
+  "settingRedirectDownloadsTitle": { "message": "将 Ctrl+J (chrome://downloads) 重定向至此" },
+  "settingRedirectDownloadsDesc": { "message": "使用可选标签页权限替代默认下载页" },
+  "settingThemeTitle": { "message": "外观" },
+  "settingThemeDesc": { "message": "自动匹配 Chrome 主题" },
+  "themeSystem": { "message": "跟随系统 / Chrome 默认" },
+  "themeDark": { "message": "深色" },
+  "themeLight": { "message": "浅色" },
+  "settingShortcutsTitle": { "message": "快捷键" },
+  "settingShortcutsDesc": { "message": "弹窗：Alt+J • 完整标签页：Alt+Shift+J" },
+  "btnShortcuts": { "message": "快捷键" },
+
+  "toastNoLink": { "message": "没有可复制的链接" },
+  "toastUrlCopied": { "message": "已复制下载链接" },
+  "toastDirectUrlCopied": { "message": "已复制重定向链接" },
+  "toastUrlsCopiedCount": {
+    "message": "已复制 $COUNT$ 个链接到剪贴板",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "已复制来源页面链接" },
+  "toastPathCopied": { "message": "已复制文件路径" },
+  "toastTempLinkRetry": { "message": "临时链接无法重新下载" },
+  "toastDownloadRestarted": { "message": "已重新开始下载" },
+  "toastDownloadFailed": { "message": "无法开始下载" },
+  "toastDownloadsStarted": {
+    "message": "已开始 $COUNT$ 个下载",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "已开始 $STARTED$ 个，失败 $FAILED$ 个",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "文件名包含无效字符" },
+  "toastInvalidUrl": { "message": "无效的链接地址" },
+  "toastFileDeleteFailed": { "message": "无法删除文件（可能正在使用中）" },
+  "toastFileDeleted": { "message": "已从磁盘删除文件" },
+  "toastOpenFileFailed": { "message": "无法打开文件（可能已移动或删除）" },
+  "toastEraseFailed": { "message": "无法从列表中移除正在进行的下载" },
+  "toastCleanedCount": {
+    "message": "已从列表清除 $COUNT$ 项",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "没有可清除的项目" },
+  "toastExported": {
+    "message": "已导出 $COUNT$ 项",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "没有可导出的项目" },
+  "toastPausedAll": { "message": "已暂停所有进行中的下载" },
+  "toastResumedAll": { "message": "已继续所有暂停的下载" },
+  "toastCanceledAll": { "message": "已取消所有进行中的下载" },
+  "toastTabsPermissionDenied": { "message": "未授予标签页权限" },
+  "toastSelectItemLabel": { "message": "选择项目" }
+}

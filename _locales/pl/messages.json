@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "Pobrane" },
+  "extShortName": { "message": "Pobrane" },
+  "extDescription": { "message": "Menedżer pobierania Chrome Material 3 z kopiowaniem linku jednym kliknięciem, filtrami i pełną kontrolą." },
+  "actionDefaultTitle": { "message": "Pobrane (Alt+J)" },
+  "cmdOpenPopup": { "message": "Otwórz okno ostatnich pobrań" },
+  "cmdOpenFullManager": { "message": "Otwórz pełną historię pobrań w karcie" },
+
+  "ctxDownloadLink": { "message": "Pobierz link" },
+  "ctxOpenFullManager": { "message": "Pokaż całą historię pobrań" },
+  "ctxOpenDefaultFolder": { "message": "Otwórz folder pobranych" },
+
+  "notifCompleteTitle": { "message": "Pobieranie zakończone" },
+  "notifFailedTitle": { "message": "Błąd pobierania" },
+  "notifDangerTitle": { "message": "Ostrzeżenie bezpieczeństwa" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Wymagana akcja",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "Pobrany plik" },
+
+  "popupTitle": { "message": "Ostatnie pobrania" },
+  "tabTitle": { "message": "Pobrane" },
+  "btnSearchFilterTitle": { "message": "Szukaj i filtruj" },
+  "btnNewDownloadTitle": { "message": "Rozpocznij pobieranie z URL" },
+  "btnNewDownload": { "message": "Nowe pobieranie" },
+  "btnMoreActionsTitle": { "message": "Więcej działań" },
+  "btnCloseTitle": { "message": "Zamknij" },
+  "btnOpenFolderTitle": { "message": "Otwórz folder pobranych" },
+  "btnClearSearchTitle": { "message": "Wyczyść wyszukiwanie" },
+  "searchPlaceholder": { "message": "Szukaj w pobranych" },
+  "btnShowAllHistory": { "message": "Pokaż całą historię pobrań" },
+  "btnSelectModeTitle": { "message": "Wybór wielokrotny" },
+
+  "activeCountSingle": { "message": "1 pobieranie w toku" },
+  "activeCountMulti": {
+    "message": "$COUNT$ pobrania w toku",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Wstrzymaj wszystkie" },
+  "btnResumeAll": { "message": "Wznów wszystkie" },
+  "btnCancelAll": { "message": "Anuluj wszystkie" },
+
+  "catAll": { "message": "Wszystkie" },
+  "catActive": { "message": "Aktywne" },
+  "catFailed": { "message": "Nieudane" },
+  "catMissing": { "message": "Usunięte" },
+  "catArchive": { "message": "Archiwa" },
+  "catApp": { "message": "Aplikacje" },
+  "catMedia": { "message": "Multimedia" },
+  "catImage": { "message": "Obrazy" },
+  "catDoc": { "message": "Dokumenty" },
+  "catOther": { "message": "Inne" },
+
+  "sortLabel": { "message": "Sortuj" },
+  "sortDateDesc": { "message": "Najnowsze" },
+  "sortDateAsc": { "message": "Najstarsze" },
+  "sortSizeDesc": { "message": "Największe" },
+  "sortSizeAsc": { "message": "Najmniejsze" },
+  "sortNameAsc": { "message": "Nazwa (A–Z)" },
+
+  "selectedCount": {
+    "message": "Zaznaczono: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Zaznacz wszystko" },
+  "btnClearSelection": { "message": "Odznacz" },
+  "btnCopySelectedLinks": { "message": "Kopiuj linki" },
+  "btnRemoveSelected": { "message": "Usuń z listy" },
+  "btnExportSelected": { "message": "Eksportuj" },
+
+  "newDlHeading": { "message": "Pobierz z adresu URL" },
+  "newDlUrlsPlaceholder": { "message": "https://przyklad.pl/plik.zip (jeden URL w wierszu)" },
+  "newDlFilenamePlaceholder": { "message": "Opcjonalna nazwa pliku (dla 1 URL)" },
+  "newDlFilenameDisabledMulti": { "message": "Nazwy dla wielu URL ustawiane są automatycznie" },
+  "btnStartDownload": { "message": "Pobierz" },
+
+  "menuOpenFolder": { "message": "Otwórz folder pobranych" },
+  "menuToggleSelect": { "message": "Wybór wielokrotny" },
+  "menuExitSelect": { "message": "Zakończ wybór wielokrotny" },
+  "menuExportUrls": { "message": "Eksportuj linki (.txt)" },
+  "menuExportCsv": { "message": "Eksportuj historię (.csv)" },
+  "menuCleanCompleted": { "message": "Wyczyść ukończone z listy" },
+  "menuCleanMissing": { "message": "Wyczyść usunięte pliki" },
+  "menuCleanFailed": { "message": "Wyczyść anulowane i błędne" },
+  "menuCleanAll": { "message": "Wyczyść wszystko" },
+  "menuSettings": { "message": "Ustawienia" },
+
+  "itemPause": { "message": "Wstrzymaj" },
+  "itemResume": { "message": "Wznów" },
+  "itemCancel": { "message": "Anuluj" },
+  "itemKeepDanger": { "message": "Zachowaj niebezpieczny plik" },
+  "itemKeepShort": { "message": "Zachowaj" },
+  "itemDiscardShort": { "message": "Odrzuć" },
+  "itemOpenFile": { "message": "Otwórz plik" },
+  "itemShowFolder": { "message": "Pokaż w folderze" },
+  "itemCopyUrl": { "message": "Kopiuj link pobierania" },
+  "itemCopyDirectUrl": { "message": "Kopiuj link przekierowany (CDN)" },
+  "itemCopyReferrer": { "message": "Kopiuj link strony źródłowej" },
+  "itemOpenReferrer": { "message": "Otwórz stronę źródłową w nowej karcie" },
+  "itemCopyPath": { "message": "Kopiuj ścieżkę pliku" },
+  "itemRetry": { "message": "Pobierz ponownie" },
+  "itemErase": { "message": "Usuń z listy" },
+  "itemDeleteDisk": { "message": "Usuń plik z dysku" },
+
+  "emptyDefault": { "message": "Pobrane pliki pojawią się tutaj" },
+  "emptyFiltered": { "message": "Brak pobrań pasujących do filtra" },
+  "groupInProgress": { "message": "W toku" },
+  "groupToday": { "message": "Dzisiaj" },
+  "groupYesterday": { "message": "Wczoraj" },
+  "groupOlder": { "message": "Starsze" },
+
+  "statusScanning": { "message": "Skanowanie bezpieczeństwa…" },
+  "statusActionRequired": { "message": "Niezweryfikowany lub potencjalnie niebezpieczny plik" },
+  "statusBlocked": { "message": "Zablokowano ze względów bezpieczeństwa" },
+  "statusPaused": { "message": "Wstrzymano" },
+  "statusVerifying": { "message": "Weryfikowanie…" },
+  "statusDeleted": { "message": "Usunięto" },
+  "statusCompleted": { "message": "Ukończono" },
+  "statusFailed": { "message": "Niepowodzenie" },
+  "statusDownloading": { "message": "Pobieranie…" },
+
+  "etaSeconds": {
+    "message": "Pozostało $SECONDS$ s",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "Pozostało $MINUTES$ min",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "Pozostało $HOURS$ godz.",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "Pozostało $HOURS$ godz. $MINUTES$ min",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/s",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "dane przeglądarki" },
+  "hostData": { "message": "adres danych" },
+  "sourceFallback": { "message": "źródło" },
+
+  "tooltipCopyUrl": {
+    "message": "Kliknij, aby skopiować link pobierania:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Strona źródłowa: $REFERRER$\n• Klik: Kopiuj link\n• Shift+Klik: Otwórz stronę",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Pokaż więcej (pozostało $COUNT$)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ więcej — zobacz pełną historię",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "Elementy: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "Elementy: $COUNT$ • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "Anulowano" },
+  "errUserShutdown": { "message": "Przerwano przy zamknięciu" },
+  "errNetworkFailed": { "message": "Błąd sieci" },
+  "errNetworkTimeout": { "message": "Przekroczono czas sieci" },
+  "errNetworkDisconnected": { "message": "Rozłączono" },
+  "errNetworkServerDown": { "message": "Serwer nieosiągalny" },
+  "errServerFailed": { "message": "Błąd serwera" },
+  "errServerNoRange": { "message": "Nie można wznowić" },
+  "errServerBadContent": { "message": "Nie znaleziono pliku" },
+  "errServerUnauthorized": { "message": "Wymagana autoryzacja" },
+  "errServerForbidden": { "message": "Dostęp zabroniony" },
+  "errFileNoSpace": { "message": "Brak miejsca na dysku" },
+  "errFileAccessDenied": { "message": "Odmowa dostępu" },
+  "errFileBlocked": { "message": "Zablokowano przez Chrome" },
+  "errFileSecurityCheckFailed": { "message": "Błąd kontroli bezpieczeństwa" },
+  "errFileVirusInfected": { "message": "Wykryto wirusa" },
+
+  "dialogCancel": { "message": "Anuluj" },
+  "dialogDeleteTitle": { "message": "Usunąć plik z dysku?" },
+  "dialogDeleteBody": {
+    "message": "„$NAME$” zostanie trwale usunięty z komputera.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Usuń" },
+  "dialogCleanAllTitle": { "message": "Wyczyścić całą historię pobrań?" },
+  "dialogCleanAllBody": {
+    "message": "Wszystkie ukończone i błędne wpisy ($COUNT$) zostaną usunięte z listy. Pliki na dysku nie zostaną usunięte.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Wyczyść wszystko" },
+  "dialogCancelAllTitle": { "message": "Anulować wszystkie aktywne pobrania?" },
+  "dialogCancelAllBody": {
+    "message": "Anulowanych zostanie $COUNT$ aktywnych pobrań.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "Anuluj wszystkie" },
+
+  "settingsTitle": { "message": "Ustawienia pobierania" },
+  "settingHideNativeTitle": { "message": "Ukryj domyślny dymek pobierania Chrome" },
+  "settingHideNativeDesc": { "message": "Używaj tylko tego menedżera pobierania" },
+  "settingOpenPopupOnCompleteTitle": { "message": "Otwórz okno automatycznie po ukończeniu" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Automatycznie otwiera dymek, gdy Chrome jest aktywny" },
+  "settingShowBadgeTitle": { "message": "Pokazuj postęp procentowy na ikonie" },
+  "settingShowBadgeDesc": { "message": "Wyświetla procent na żywo podczas pobierania" },
+  "settingNotifyCompleteTitle": { "message": "Powiadamiaj po ukończeniu pobierania" },
+  "settingNotifyCompleteDesc": { "message": "Wysyła powiadomienie systemowe" },
+  "settingNotifyErrorTitle": { "message": "Powiadamiaj o błędach i ostrzeżeniach" },
+  "settingNotifyErrorDesc": { "message": "Informuje o niepowodzeniu lub wymaganej akcji" },
+  "settingRedirectDownloadsTitle": { "message": "Przekieruj Ctrl+J (chrome://downloads) tutaj" },
+  "settingRedirectDownloadsDesc": { "message": "Wymaga opcjonalnego uprawnienia do kart" },
+  "settingThemeTitle": { "message": "Wygląd" },
+  "settingThemeDesc": { "message": "Automatycznie dopasowuje się do motywu Chrome" },
+  "themeSystem": { "message": "Domyślny urządzenia / Chrome" },
+  "themeDark": { "message": "Ciemny" },
+  "themeLight": { "message": "Jasny" },
+  "settingShortcutsTitle": { "message": "Skróty klawiszowe" },
+  "settingShortcutsDesc": { "message": "Okno: Alt+J • Pełna karta: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Skróty" },
+
+  "toastNoLink": { "message": "Brak linku do skopiowania" },
+  "toastUrlCopied": { "message": "Skopiowano link pobierania" },
+  "toastDirectUrlCopied": { "message": "Skopiowano link przekierowany" },
+  "toastUrlsCopiedCount": {
+    "message": "Skopiowano $COUNT$ linków do schowka",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Skopiowano link strony źródłowej" },
+  "toastPathCopied": { "message": "Skopiowano ścieżkę pliku" },
+  "toastTempLinkRetry": { "message": "Nie można ponowić tymczasowego linku" },
+  "toastDownloadRestarted": { "message": "Pobieranie wznowione" },
+  "toastDownloadFailed": { "message": "Nie udało się rozpocząć pobierania" },
+  "toastDownloadsStarted": {
+    "message": "Rozpoczęto pobrań: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "Rozpoczęto: $STARTED$, błędy: $FAILED$",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "Nazwa pliku zawiera niedozwolone znaki" },
+  "toastInvalidUrl": { "message": "Nieprawidłowy adres URL" },
+  "toastFileDeleteFailed": { "message": "Nie udało się usunąć pliku (może być używany)" },
+  "toastFileDeleted": { "message": "Plik usunięty z dysku" },
+  "toastOpenFileFailed": { "message": "Nie udało się otworzyć pliku (przeniesiony lub usunięty)" },
+  "toastEraseFailed": { "message": "Nie można usunąć aktywnego pobierania z listy" },
+  "toastCleanedCount": {
+    "message": "Usunięto z listy: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Brak elementów do wyczyszczenia" },
+  "toastExported": {
+    "message": "Wyeksportowano: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Brak elementów do eksportu" },
+  "toastPausedAll": { "message": "Wstrzymano aktywne pobrania" },
+  "toastResumedAll": { "message": "Wznowiono wstrzymane pobrania" },
+  "toastCanceledAll": { "message": "Anulowano aktywne pobrania" },
+  "toastTabsPermissionDenied": { "message": "Nie udzielono uprawnienia do kart" },
+  "toastSelectItemLabel": { "message": "Zaznacz element" }
+}

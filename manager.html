@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>İndirilenler</title>
+  <title data-i18n="tabTitle">İndirilenler</title>
   <link rel="stylesheet" href="manager.css" />
 </head>
 <body>
@@ -12,21 +12,21 @@
     <!-- POPUP HEADER (1:1 Chrome Download Bubble Header) -->
     <header id="popupHeader" class="bubble-header">
       <div class="bubble-title-group">
-        <h1 class="bubble-title">Son indirmeler</h1>
+        <h1 class="bubble-title" data-i18n="popupTitle">Son indirmeler</h1>
         <span id="bubbleLiveSub" class="bubble-subtitle hidden"></span>
       </div>
       <div class="bubble-header-actions">
-        <button id="btnTogglePopupSearch" class="cr-icon-btn" title="Ara ve filtrele">
-          <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+        <button id="btnTogglePopupSearch" type="button" class="cr-icon-btn" data-i18n-title="btnSearchFilterTitle" title="Ara ve filtrele" aria-label="Ara ve filtrele">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
         </button>
-        <button id="btnPopupNewDl" class="cr-icon-btn" title="Bağlantıdan yeni indirme başlat">
-          <svg viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
+        <button id="btnPopupNewDl" type="button" class="cr-icon-btn" data-i18n-title="btnNewDownloadTitle" title="Bağlantıdan yeni indirme başlat" aria-label="Bağlantıdan yeni indirme başlat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></svg>
         </button>
-        <button id="btnPopupMore" class="cr-icon-btn" title="Diğer işlemler">
-          <svg viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        <button id="btnPopupMore" type="button" class="cr-icon-btn" data-i18n-title="btnMoreActionsTitle" title="Diğer işlemler" aria-label="Diğer işlemler" aria-haspopup="menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
         </button>
-        <button id="btnPopupClose" class="cr-icon-btn" title="Kapat">
-          <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        <button id="btnPopupClose" type="button" class="cr-icon-btn" data-i18n-title="btnCloseTitle" title="Kapat" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
         </button>
       </div>
     </header>
@@ -35,50 +35,99 @@
     <header id="tabHeader" class="cr-toolbar hidden">
       <div class="cr-toolbar-left">
         <img src="icons/icon48.png" alt="" class="cr-page-logo" />
-        <h1 class="cr-page-title">İndirilenler</h1>
+        <h1 class="cr-page-title" data-i18n="tabTitle">İndirilenler</h1>
       </div>
 
       <div class="cr-toolbar-center">
         <div class="cr-search-pill">
-          <svg class="cr-search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
-          <input id="tabSearchInput" type="text" placeholder="İndirilenlerde ara" autocomplete="off" />
-          <button id="btnClearTabSearch" class="cr-icon-btn small hidden" title="Aramayı temizle">
-            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg class="cr-search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input id="tabSearchInput" type="text" data-i18n-placeholder="searchPlaceholder" placeholder="İndirilenlerde ara" autocomplete="off" />
+          <button id="btnClearTabSearch" type="button" class="cr-icon-btn small hidden" data-i18n-title="btnClearSearchTitle" title="Aramayı temizle" aria-label="Aramayı temizle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
           </button>
         </div>
       </div>
 
       <div class="cr-toolbar-right">
-        <button id="btnTabNewDl" class="cr-tonal-btn">Yeni indirme</button>
-        <button id="btnTabFolder" class="cr-icon-btn" title="İndirilenler klasörünü aç">
-          <svg viewBox="0 0 24 24"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+        <button id="btnTabNewDl" type="button" class="cr-tonal-btn" data-i18n="btnNewDownload">Yeni indirme</button>
+        <button id="btnTabSelect" type="button" class="cr-icon-btn" data-i18n-title="btnSelectModeTitle" title="Çoklu seçim" aria-label="Çoklu seçim">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 7l-1.41-1.41-6.34 6.34 1.41 1.41L18 7zm4.24-1.41L11.66 16.17 7.48 12l-1.41 1.41L11.66 19l12-12-1.42-1.41zM.41 13.41L6 19l1.41-1.41L1.83 12 .41 13.41z"/></svg>
         </button>
-        <button id="btnTabMore" class="cr-icon-btn" title="Diğer işlemler">
-          <svg viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
+        <button id="btnTabFolder" type="button" class="cr-icon-btn" data-i18n-title="btnOpenFolderTitle" title="İndirilenler klasörünü aç" aria-label="İndirilenler klasörünü aç">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2h-8l-2-2z"/></svg>
+        </button>
+        <button id="btnTabMore" type="button" class="cr-icon-btn" data-i18n-title="btnMoreActionsTitle" title="Diğer işlemler" aria-label="Diğer işlemler" aria-haspopup="menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg>
         </button>
       </div>
     </header>
+
+    <!-- Active Bulk Controls Bar (visible when >= 2 active downloads exist) -->
+    <section id="activeBulkBar" class="bulk-strip hidden" aria-live="polite">
+      <span id="activeBulkLabel" class="bulk-strip-label"></span>
+      <div class="bulk-strip-actions">
+        <button id="btnPauseAll" type="button" class="cr-outline-btn compact hidden" data-i18n="btnPauseAll">Tümünü duraklat</button>
+        <button id="btnResumeAll" type="button" class="cr-tonal-btn compact hidden" data-i18n="btnResumeAll">Tümünü devam ettir</button>
+        <button id="btnCancelAll" type="button" class="cr-outline-btn compact danger-outline" data-i18n="btnCancelAll">Tümünü iptal et</button>
+      </div>
+    </section>
+
+    <!-- Multi-Select Action Bar -->
+    <section id="selectBar" class="bulk-strip select-strip hidden">
+      <div class="select-strip-left">
+        <span id="selectCountLabel" class="bulk-strip-label"></span>
+        <button id="btnSelectAll" type="button" class="cr-text-btn" data-i18n="btnSelectAll">Tümünü seç</button>
+      </div>
+      <div class="bulk-strip-actions">
+        <button id="btnCopySelected" type="button" class="cr-icon-btn small" data-i18n-title="btnCopySelectedLinks" title="Bağlantıları kopyala" aria-label="Bağlantıları kopyala">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+        </button>
+        <button id="btnExportSelected" type="button" class="cr-icon-btn small" data-i18n-title="btnExportSelected" title="Dışa aktar" aria-label="Dışa aktar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        </button>
+        <button id="btnRemoveSelected" type="button" class="cr-icon-btn small danger-icon" data-i18n-title="btnRemoveSelected" title="Listeden kaldır" aria-label="Listeden kaldır">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 19c0 1.1.9 2 2 2h8c1.1 0 2-.9 2-2V7H6v12zM19 4h-3.5l-1-1h-5l-1 1H5v2h14V4z"/></svg>
+        </button>
+        <button id="btnExitSelect" type="button" class="cr-icon-btn small" data-i18n-title="btnCloseTitle" title="Kapat" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </div>
+    </section>
 
     <!-- Collapsible Search & Filter Panel for Popup / Always visible chips in Tab -->
     <section id="filterSection" class="filter-section hidden">
       <div id="popupSearchWrap" class="popup-search-wrap">
         <div class="cr-search-pill compact">
-          <svg class="cr-search-icon" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
-          <input id="popupSearchInput" type="text" placeholder="İndirilenlerde ara" autocomplete="off" />
-          <button id="btnClearPopupSearch" class="cr-icon-btn small hidden" title="Temizle">
-            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <svg class="cr-search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          <input id="popupSearchInput" type="text" data-i18n-placeholder="searchPlaceholder" placeholder="İndirilenlerde ara" autocomplete="off" />
+          <button id="btnClearPopupSearch" type="button" class="cr-icon-btn small hidden" data-i18n-title="btnClearSearchTitle" title="Aramayı temizle" aria-label="Aramayı temizle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
           </button>
         </div>
       </div>
 
-      <div id="categoryBar" class="cr-chips-bar">
-        <button class="cr-chip active" data-cat="all">Tümü</button>
-        <button class="cr-chip" data-cat="active">Aktif</button>
-        <button class="cr-chip" data-cat="archive">Arşiv</button>
-        <button class="cr-chip" data-cat="app">Uygulama</button>
-        <button class="cr-chip" data-cat="media">Medya</button>
-        <button class="cr-chip" data-cat="image">Görsel</button>
-        <button class="cr-chip" data-cat="doc">Belge</button>
+      <div id="categoryBar" class="cr-chips-bar" role="tablist">
+        <button type="button" class="cr-chip active" data-cat="all" role="tab" aria-selected="true" data-i18n="catAll">Tümü</button>
+        <button type="button" class="cr-chip" data-cat="active" role="tab" aria-selected="false" data-i18n="catActive">Aktif</button>
+        <button type="button" class="cr-chip" data-cat="failed" role="tab" aria-selected="false" data-i18n="catFailed">Başarısız</button>
+        <button type="button" class="cr-chip" data-cat="missing" role="tab" aria-selected="false" data-i18n="catMissing">Silinmiş</button>
+        <button type="button" class="cr-chip" data-cat="archive" role="tab" aria-selected="false" data-i18n="catArchive">Arşiv</button>
+        <button type="button" class="cr-chip" data-cat="app" role="tab" aria-selected="false" data-i18n="catApp">Uygulama</button>
+        <button type="button" class="cr-chip" data-cat="media" role="tab" aria-selected="false" data-i18n="catMedia">Medya</button>
+        <button type="button" class="cr-chip" data-cat="image" role="tab" aria-selected="false" data-i18n="catImage">Görsel</button>
+        <button type="button" class="cr-chip" data-cat="doc" role="tab" aria-selected="false" data-i18n="catDoc">Belge</button>
+        <button type="button" class="cr-chip" data-cat="other" role="tab" aria-selected="false" data-i18n="catOther">Diğer</button>
+      </div>
+
+      <div class="filter-meta-row">
+        <span id="statsLabel" class="stats-label"></span>
+        <select id="sortSelect" class="cr-select compact" data-i18n-title="sortLabel" aria-label="Sıralama">
+          <option value="date-desc" data-i18n="sortDateDesc">En yeni</option>
+          <option value="date-asc" data-i18n="sortDateAsc">En eski</option>
+          <option value="size-desc" data-i18n="sortSizeDesc">En büyük</option>
+          <option value="size-asc" data-i18n="sortSizeAsc">En küçük</option>
+          <option value="name-asc" data-i18n="sortNameAsc">Ad (A–Z)</option>
+        </select>
       </div>
     </section>
 
@@ -86,136 +135,176 @@
     <section id="newDownloadDrawer" class="new-dl-box hidden">
       <div class="new-dl-inner">
         <div class="new-dl-head">
-          <span>Bağlantıdan indir</span>
-          <button id="btnCloseNewDl" class="cr-icon-btn small" title="Kapat">
-            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <span data-i18n="newDlHeading">Bağlantıdan indir</span>
+          <button id="btnCloseNewDl" type="button" class="cr-icon-btn small" data-i18n-title="btnCloseTitle" title="Kapat" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
           </button>
         </div>
-        <textarea id="newDlUrls" rows="2" placeholder="https://ornek.com/dosya.zip (birden fazla satır eklenebilir)"></textarea>
+        <textarea id="newDlUrls" rows="2" data-i18n-placeholder="newDlUrlsPlaceholder" placeholder="https://ornek.com/dosya.zip (her satıra bir bağlantı)"></textarea>
         <div class="new-dl-foot">
-          <input id="newDlFilename" type="text" placeholder="İsteğe bağlı dosya adı" />
-          <button id="btnStartNewDl" class="cr-filled-btn">İndir</button>
+          <input id="newDlFilename" type="text" data-i18n-placeholder="newDlFilenamePlaceholder" placeholder="İsteğe bağlı dosya adı (tek bağlantı için)" />
+          <button id="btnStartNewDl" type="button" class="cr-filled-btn" data-i18n="btnStartDownload">İndir</button>
         </div>
       </div>
     </section>
 
     <!-- Main Scrollable Content -->
     <main id="mainViewport" class="main-viewport">
-      <div id="downloadsList" class="downloads-container"></div>
+      <div id="downloadsList" class="downloads-container" role="list"></div>
+
+      <div id="loadMoreWrap" class="load-more-wrap hidden">
+        <button id="btnLoadMore" type="button" class="cr-outline-btn hidden"></button>
+        <button id="btnPopupMoreHint" type="button" class="popup-more-hint hidden"></button>
+      </div>
 
       <div id="emptyState" class="cr-empty hidden">
-        <svg class="cr-empty-icon" viewBox="0 0 24 24"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
-        <p id="emptyTitle" class="cr-empty-text">İndirdiğiniz dosyalar burada görünür</p>
+        <svg class="cr-empty-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+        <p id="emptyTitle" class="cr-empty-text" data-i18n="emptyDefault">İndirdiğiniz dosyalar burada görünür</p>
       </div>
     </main>
 
     <!-- POPUP FOOTER (1:1 Chrome Download Bubble Footer) -->
     <footer id="popupFooter" class="bubble-footer">
-      <button id="btnShowAllHistory" class="bubble-footer-btn">
-        <span>Tüm indirme geçmişini göster</span>
-        <svg viewBox="0 0 24 24"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+      <button id="btnShowAllHistory" type="button" class="bubble-footer-btn">
+        <span data-i18n="btnShowAllHistory">Tüm indirme geçmişini göster</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
       </button>
     </footer>
 
     <!-- Top-level More Menu (cr-action-menu) -->
-    <div id="globalMenu" class="cr-menu hidden">
-      <button data-gact="open-folder" class="cr-menu-item">İndirilenler klasörünü aç</button>
-      <div class="cr-menu-hr"></div>
-      <button data-gact="clean-completed" class="cr-menu-item">Tamamlananları listeden temizle</button>
-      <button data-gact="clean-missing" class="cr-menu-item">Silinmiş dosyaları listeden temizle</button>
-      <button data-gact="clean-failed" class="cr-menu-item">İptal ve hatalı olanları temizle</button>
-      <button data-gact="clean-all" class="cr-menu-item">Tümünü temizle</button>
-      <div class="cr-menu-hr"></div>
-      <button data-gact="open-settings" class="cr-menu-item">Ayarlar</button>
+    <div id="globalMenu" class="cr-menu hidden" role="menu">
+      <button type="button" role="menuitem" data-gact="open-folder" class="cr-menu-item" data-i18n="menuOpenFolder">İndirilenler klasörünü aç</button>
+      <button type="button" role="menuitem" id="menuItemToggleSelect" data-gact="toggle-select" class="cr-menu-item" data-i18n="menuToggleSelect">Çoklu seçim</button>
+      <div class="cr-menu-hr" role="separator"></div>
+      <button type="button" role="menuitem" data-gact="export-urls" class="cr-menu-item" data-i18n="menuExportUrls">Bağlantıları dışa aktar (.txt)</button>
+      <button type="button" role="menuitem" data-gact="export-csv" class="cr-menu-item" data-i18n="menuExportCsv">Geçmişi dışa aktar (.csv)</button>
+      <div class="cr-menu-hr" role="separator"></div>
+      <button type="button" role="menuitem" data-gact="clean-completed" class="cr-menu-item" data-i18n="menuCleanCompleted">Tamamlananları listeden temizle</button>
+      <button type="button" role="menuitem" data-gact="clean-missing" class="cr-menu-item" data-i18n="menuCleanMissing">Silinmiş dosyaları listeden temizle</button>
+      <button type="button" role="menuitem" data-gact="clean-failed" class="cr-menu-item" data-i18n="menuCleanFailed">İptal ve hatalı olanları temizle</button>
+      <button type="button" role="menuitem" data-gact="clean-all" class="cr-menu-item cr-danger-item" data-i18n="menuCleanAll">Tümünü temizle</button>
+      <div class="cr-menu-hr" role="separator"></div>
+      <button type="button" role="menuitem" data-gact="open-settings" class="cr-menu-item" data-i18n="menuSettings">Ayarlar</button>
     </div>
 
     <!-- Per-Item Action / Right-Click Menu (cr-action-menu) -->
-    <div id="itemMenu" class="cr-menu hidden">
-      <button data-iact="open-file" class="cr-menu-item">Dosyayı aç</button>
-      <button data-iact="show-folder" class="cr-menu-item">Klasörde göster</button>
-      <div class="cr-menu-hr"></div>
-      <button data-iact="copy-url" class="cr-menu-item">İndirme bağlantısını kopyala</button>
-      <button data-iact="copy-referrer" class="cr-menu-item">Kaynak sayfa bağlantısını kopyala</button>
-      <button data-iact="open-referrer" class="cr-menu-item">Kaynak sayfayı yeni sekmede aç</button>
-      <button data-iact="copy-path" class="cr-menu-item">Dosya yolunu kopyala</button>
-      <div class="cr-menu-hr"></div>
-      <button data-iact="retry" class="cr-menu-item">Tekrar indir</button>
-      <button data-iact="erase" class="cr-menu-item">Listeden kaldır</button>
-      <button data-iact="delete-disk" class="cr-menu-item cr-danger-item">Dosyayı diskten sil</button>
+    <div id="itemMenu" class="cr-menu hidden" role="menu">
+      <button type="button" role="menuitem" data-iact="pause" class="cr-menu-item hidden" data-i18n="itemPause">Duraklat</button>
+      <button type="button" role="menuitem" data-iact="resume" class="cr-menu-item hidden" data-i18n="itemResume">Devam et</button>
+      <button type="button" role="menuitem" data-iact="accept-danger" class="cr-menu-item cr-warning-item hidden" data-i18n="itemKeepDanger">Tehlikeli dosyayı tut</button>
+      <button type="button" role="menuitem" data-iact="cancel" class="cr-menu-item cr-danger-item hidden" data-i18n="itemCancel">İptal et</button>
+      <div id="itemMenuActiveHr" class="cr-menu-hr hidden" role="separator"></div>
+
+      <button type="button" role="menuitem" data-iact="open-file" class="cr-menu-item" data-i18n="itemOpenFile">Dosyayı aç</button>
+      <button type="button" role="menuitem" data-iact="show-folder" class="cr-menu-item" data-i18n="itemShowFolder">Klasörde göster</button>
+      <div class="cr-menu-hr" role="separator"></div>
+      <button type="button" role="menuitem" data-iact="copy-url" class="cr-menu-item" data-i18n="itemCopyUrl">İndirme bağlantısını kopyala</button>
+      <button type="button" role="menuitem" id="itemMenuDirectUrl" data-iact="copy-direct-url" class="cr-menu-item hidden" data-i18n="itemCopyDirectUrl">Yönlendirilen bağlantıyı (CDN) kopyala</button>
+      <button type="button" role="menuitem" data-iact="copy-referrer" class="cr-menu-item" data-i18n="itemCopyReferrer">Kaynak sayfa bağlantısını kopyala</button>
+      <button type="button" role="menuitem" data-iact="open-referrer" class="cr-menu-item" data-i18n="itemOpenReferrer">Kaynak sayfayı yeni sekmede aç</button>
+      <button type="button" role="menuitem" data-iact="copy-path" class="cr-menu-item" data-i18n="itemCopyPath">Dosya yolunu kopyala</button>
+      <div class="cr-menu-hr" role="separator"></div>
+      <button type="button" role="menuitem" data-iact="retry" class="cr-menu-item" data-i18n="itemRetry">Tekrar indir</button>
+      <button type="button" role="menuitem" data-iact="erase" class="cr-menu-item" data-i18n="itemErase">Listeden kaldır</button>
+      <button type="button" role="menuitem" data-iact="delete-disk" class="cr-menu-item cr-danger-item" data-i18n="itemDeleteDisk">Dosyayı diskten sil</button>
     </div>
 
-    <!-- Chrome GM3 Dialog: Delete File Confirmation -->
-    <div id="deleteDialog" class="cr-dialog-backdrop hidden">
+    <!-- Chrome GM3 Reusable Confirmation Dialog -->
+    <div id="confirmDialog" class="cr-dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirmDialogTitle" aria-describedby="confirmDialogDesc">
       <div class="cr-dialog">
-        <h2 class="cr-dialog-title">Dosya diskten silinsin mi?</h2>
-        <p id="deleteDialogDesc" class="cr-dialog-body"></p>
+        <h2 id="confirmDialogTitle" class="cr-dialog-title"></h2>
+        <p id="confirmDialogDesc" class="cr-dialog-body"></p>
         <div class="cr-dialog-actions">
-          <button id="btnCancelDelete" class="cr-outline-btn">İptal</button>
-          <button id="btnConfirmDelete" class="cr-filled-btn danger">Sil</button>
+          <button id="btnCancelConfirm" type="button" class="cr-outline-btn" data-i18n="dialogCancel">İptal</button>
+          <button id="btnSubmitConfirm" type="button" class="cr-filled-btn danger"></button>
         </div>
       </div>
     </div>
 
     <!-- Chrome GM3 Dialog: Settings -->
-    <div id="settingsModal" class="cr-dialog-backdrop hidden">
+    <div id="settingsModal" class="cr-dialog-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="settingsModalTitle">
       <div class="cr-dialog wide">
         <div class="cr-dialog-head">
-          <h2 class="cr-dialog-title">İndirme ayarları</h2>
-          <button id="btnCloseSettings" class="cr-icon-btn small" title="Kapat">
-            <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+          <h2 id="settingsModalTitle" class="cr-dialog-title" data-i18n="settingsTitle">İndirme ayarları</h2>
+          <button id="btnCloseSettings" type="button" class="cr-icon-btn small" data-i18n-title="btnCloseTitle" title="Kapat" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
           </button>
         </div>
 
         <div class="cr-settings-list">
           <label class="cr-setting-row">
             <div class="cr-setting-text">
-              <span>Chrome'un varsayılan indirme balonunu gizle</span>
-              <small>Yalnızca bu indirme penceresi kullanılır</small>
+              <span data-i18n="settingHideNativeTitle">Chrome'un varsayılan indirme balonunu gizle</span>
+              <small data-i18n="settingHideNativeDesc">Yalnızca bu indirme penceresi kullanılır</small>
             </div>
             <input type="checkbox" id="chkHideNative" class="cr-switch" />
           </label>
 
           <label class="cr-setting-row">
             <div class="cr-setting-text">
-              <span>Araç çubuğu simgesinde ilerleme yüzdesini göster</span>
-              <small>Aktif indirmelerde simge üzerinde yüzde görünür</small>
+              <span data-i18n="settingOpenPopupOnCompleteTitle">İndirme bitince pencereyi otomatik aç</span>
+              <small data-i18n="settingOpenPopupOnCompleteDesc">Chrome penceresi aktifken indirme tamamlanınca balonu açar</small>
+            </div>
+            <input type="checkbox" id="chkOpenPopupOnComplete" class="cr-switch" />
+          </label>
+
+          <label class="cr-setting-row">
+            <div class="cr-setting-text">
+              <span data-i18n="settingShowBadgeTitle">Araç çubuğu simgesinde ilerleme yüzdesini göster</span>
+              <small data-i18n="settingShowBadgeDesc">Aktif indirmelerde simge üzerinde yüzde görünür</small>
             </div>
             <input type="checkbox" id="chkShowBadge" class="cr-switch" />
           </label>
 
           <label class="cr-setting-row">
             <div class="cr-setting-text">
-              <span>İndirme tamamlandığında bildirim göster</span>
-              <small>Masaüstü bildirimi gönderir</small>
+              <span data-i18n="settingNotifyCompleteTitle">İndirme tamamlandığında bildirim göster</span>
+              <small data-i18n="settingNotifyCompleteDesc">Masaüstü bildirimi gönderir</small>
             </div>
             <input type="checkbox" id="chkNotify" class="cr-switch" />
           </label>
 
+          <label class="cr-setting-row">
+            <div class="cr-setting-text">
+              <span data-i18n="settingNotifyErrorTitle">Hata ve güvenlik uyarısında bildirim göster</span>
+              <small data-i18n="settingNotifyErrorDesc">İndirme kesildiğinde veya onay gerektiğinde uyarır</small>
+            </div>
+            <input type="checkbox" id="chkNotifyError" class="cr-switch" />
+          </label>
+
+          <label class="cr-setting-row">
+            <div class="cr-setting-text">
+              <span data-i18n="settingRedirectDownloadsTitle">Ctrl+J (chrome://downloads) sayfasını yönlendir</span>
+              <small data-i18n="settingRedirectDownloadsDesc">İsteğe bağlı sekme izniyle eski indirme sayfası yerine burayı açar</small>
+            </div>
+            <input type="checkbox" id="chkRedirectDownloads" class="cr-switch" />
+          </label>
+
           <div class="cr-setting-row">
             <div class="cr-setting-text">
-              <span>Görünüm</span>
-              <small>Chrome temasıyla otomatik eşleşir</small>
+              <span data-i18n="settingThemeTitle">Görünüm</span>
+              <small data-i18n="settingThemeDesc">Chrome temasıyla otomatik eşleşir</small>
             </div>
             <select id="selTheme" class="cr-select">
-              <option value="system">Cihaz / Chrome varsayılanı</option>
-              <option value="dark">Koyu</option>
-              <option value="light">Açık</option>
+              <option value="system" data-i18n="themeSystem">Cihaz / Chrome varsayılanı</option>
+              <option value="dark" data-i18n="themeDark">Koyu</option>
+              <option value="light" data-i18n="themeLight">Açık</option>
             </select>
           </div>
 
           <div class="cr-setting-row">
             <div class="cr-setting-text">
-              <span>Klavye kısayolları</span>
-              <small>Balon: Alt+J • Tam sayfa: Alt+Shift+J</small>
+              <span data-i18n="settingShortcutsTitle">Klavye kısayolları</span>
+              <small data-i18n="settingShortcutsDesc">Balon: Alt+J • Tam sayfa: Alt+Shift+J</small>
             </div>
-            <button id="btnOpenShortcuts" class="cr-outline-btn">Kısayollar</button>
+            <button id="btnOpenShortcuts" type="button" class="cr-outline-btn" data-i18n="btnShortcuts">Kısayollar</button>
           </div>
         </div>
       </div>
     </div>
 
     <!-- Chrome GM3 Snackbar Toast -->
-    <div id="toast" class="cr-toast hidden"></div>
+    <div id="toast" class="cr-toast hidden" role="status" aria-live="polite"></div>
   </div>
 
   <script src="manager.js"></script>

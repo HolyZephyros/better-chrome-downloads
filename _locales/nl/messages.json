@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "Downloads" },
+  "extShortName": { "message": "Downloads" },
+  "extDescription": { "message": "Authentieke Chrome Material 3-downloadbeheerder met 1-klik link kopiëren, slimme filters en volledige controle." },
+  "actionDefaultTitle": { "message": "Downloads (Alt+J)" },
+  "cmdOpenPopup": { "message": "Pop-up voor recente downloads openen" },
+  "cmdOpenFullManager": { "message": "Volledige downloadgeschiedenis in een tabblad openen" },
+
+  "ctxDownloadLink": { "message": "Link downloaden" },
+  "ctxOpenFullManager": { "message": "Volledige downloadgeschiedenis weergeven" },
+  "ctxOpenDefaultFolder": { "message": "Downloadmap openen" },
+
+  "notifCompleteTitle": { "message": "Download voltooid" },
+  "notifFailedTitle": { "message": "Download mislukt" },
+  "notifDangerTitle": { "message": "Beveiligingswaarschuwing" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Actie vereist",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "Gedownload bestand" },
+
+  "popupTitle": { "message": "Recente downloads" },
+  "tabTitle": { "message": "Downloads" },
+  "btnSearchFilterTitle": { "message": "Zoeken en filteren" },
+  "btnNewDownloadTitle": { "message": "Nieuwe download starten via URL" },
+  "btnNewDownload": { "message": "Nieuwe download" },
+  "btnMoreActionsTitle": { "message": "Meer acties" },
+  "btnCloseTitle": { "message": "Sluiten" },
+  "btnOpenFolderTitle": { "message": "Downloadmap openen" },
+  "btnClearSearchTitle": { "message": "Zoekopdracht wissen" },
+  "searchPlaceholder": { "message": "Zoeken in downloads" },
+  "btnShowAllHistory": { "message": "Volledige downloadgeschiedenis weergeven" },
+  "btnSelectModeTitle": { "message": "Meervoudige selectie" },
+
+  "activeCountSingle": { "message": "1 download bezig" },
+  "activeCountMulti": {
+    "message": "$COUNT$ downloads bezig",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Alles pauzeren" },
+  "btnResumeAll": { "message": "Alles hervatten" },
+  "btnCancelAll": { "message": "Alles annuleren" },
+
+  "catAll": { "message": "Alles" },
+  "catActive": { "message": "Actief" },
+  "catFailed": { "message": "Mislukt" },
+  "catMissing": { "message": "Verwijderd" },
+  "catArchive": { "message": "Archieven" },
+  "catApp": { "message": "Apps" },
+  "catMedia": { "message": "Media" },
+  "catImage": { "message": "Afbeeldingen" },
+  "catDoc": { "message": "Documenten" },
+  "catOther": { "message": "Overig" },
+
+  "sortLabel": { "message": "Sorteren" },
+  "sortDateDesc": { "message": "Nieuwste" },
+  "sortDateAsc": { "message": "Oudste" },
+  "sortSizeDesc": { "message": "Grootste" },
+  "sortSizeAsc": { "message": "Kleinste" },
+  "sortNameAsc": { "message": "Naam (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$ geselecteerd",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Alles selecteren" },
+  "btnClearSelection": { "message": "Wissen" },
+  "btnCopySelectedLinks": { "message": "Links kopiëren" },
+  "btnRemoveSelected": { "message": "Uit lijst verwijderen" },
+  "btnExportSelected": { "message": "Exporteren" },
+
+  "newDlHeading": { "message": "Downloaden via URL" },
+  "newDlUrlsPlaceholder": { "message": "https://voorbeeld.nl/bestand.zip (één URL per regel)" },
+  "newDlFilenamePlaceholder": { "message": "Optionele bestandsnaam (alleen bij 1 URL)" },
+  "newDlFilenameDisabledMulti": { "message": "Bestandsnaam wordt automatisch gekozen voor meerdere URL's" },
+  "btnStartDownload": { "message": "Downloaden" },
+
+  "menuOpenFolder": { "message": "Downloadmap openen" },
+  "menuToggleSelect": { "message": "Meervoudige selectie" },
+  "menuExitSelect": { "message": "Selectie afsluiten" },
+  "menuExportUrls": { "message": "Links exporteren (.txt)" },
+  "menuExportCsv": { "message": "Geschiedenis exporteren (.csv)" },
+  "menuCleanCompleted": { "message": "Voltooide uit lijst wissen" },
+  "menuCleanMissing": { "message": "Verwijderde bestanden wissen" },
+  "menuCleanFailed": { "message": "Geannuleerde & mislukte wissen" },
+  "menuCleanAll": { "message": "Alles wissen" },
+  "menuSettings": { "message": "Instellingen" },
+
+  "itemPause": { "message": "Pauzeren" },
+  "itemResume": { "message": "Hervatten" },
+  "itemCancel": { "message": "Annuleren" },
+  "itemKeepDanger": { "message": "Gevaarlijk bestand behouden" },
+  "itemKeepShort": { "message": "Behouden" },
+  "itemDiscardShort": { "message": "Verwijderen" },
+  "itemOpenFile": { "message": "Bestand openen" },
+  "itemShowFolder": { "message": "Weergeven in map" },
+  "itemCopyUrl": { "message": "Downloadlink kopiëren" },
+  "itemCopyDirectUrl": { "message": "Doorverwezen link (CDN) kopiëren" },
+  "itemCopyReferrer": { "message": "Bronpaginalink kopiëren" },
+  "itemOpenReferrer": { "message": "Bronpagina openen in nieuw tabblad" },
+  "itemCopyPath": { "message": "Bestandspad kopiëren" },
+  "itemRetry": { "message": "Opnieuw downloaden" },
+  "itemErase": { "message": "Uit lijst verwijderen" },
+  "itemDeleteDisk": { "message": "Bestand van schijf verwijderen" },
+
+  "emptyDefault": { "message": "Bestanden die je downloadt verschijnen hier" },
+  "emptyFiltered": { "message": "Geen downloads gevonden voor dit filter" },
+  "groupInProgress": { "message": "Bezig" },
+  "groupToday": { "message": "Vandaag" },
+  "groupYesterday": { "message": "Gisteren" },
+  "groupOlder": { "message": "Ouder" },
+
+  "statusScanning": { "message": "Beveiligingsscan bezig…" },
+  "statusActionRequired": { "message": "Niet-geverifieerd of mogelijk gevaarlijk bestand" },
+  "statusBlocked": { "message": "Geblokkeerd voor veiligheid" },
+  "statusPaused": { "message": "Gepauzeerd" },
+  "statusVerifying": { "message": "Verifiëren…" },
+  "statusDeleted": { "message": "Verwijderd" },
+  "statusCompleted": { "message": "Voltooid" },
+  "statusFailed": { "message": "Mislukt" },
+  "statusDownloading": { "message": "Downloaden…" },
+
+  "etaSeconds": {
+    "message": "Nog $SECONDS$ sec.",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "Nog $MINUTES$ min.",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "Nog $HOURS$ uur",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "Nog $HOURS$ uur $MINUTES$ min.",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/s",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "browsergegevens" },
+  "hostData": { "message": "gegevens-URI" },
+  "sourceFallback": { "message": "bron" },
+
+  "tooltipCopyUrl": {
+    "message": "Klik om de downloadlink te kopiëren:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Bronpagina: $REFERRER$\n• Klik: Bronlink kopiëren\n• Shift+Klik: Pagina openen",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Meer tonen ($COUNT$ over)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ meer items — volledige geschiedenis bekijken",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ items",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ items • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "Geannuleerd" },
+  "errUserShutdown": { "message": "Onderbroken bij afsluiten" },
+  "errNetworkFailed": { "message": "Netwerkfout" },
+  "errNetworkTimeout": { "message": "Netwerktime-out" },
+  "errNetworkDisconnected": { "message": "Verbinding verbroken" },
+  "errNetworkServerDown": { "message": "Server onbereikbaar" },
+  "errServerFailed": { "message": "Serverfout" },
+  "errServerNoRange": { "message": "Kan niet hervatten" },
+  "errServerBadContent": { "message": "Bestand niet gevonden" },
+  "errServerUnauthorized": { "message": "Autorisatie vereist" },
+  "errServerForbidden": { "message": "Toegang verboden" },
+  "errFileNoSpace": { "message": "Onvoldoende schijfruimte" },
+  "errFileAccessDenied": { "message": "Toegang geweigerd" },
+  "errFileBlocked": { "message": "Geblokkeerd door Chrome" },
+  "errFileSecurityCheckFailed": { "message": "Beveiligingscontrole mislukt" },
+  "errFileVirusInfected": { "message": "Virus gedetecteerd" },
+
+  "dialogCancel": { "message": "Annuleren" },
+  "dialogDeleteTitle": { "message": "Bestand van schijf verwijderen?" },
+  "dialogDeleteBody": {
+    "message": "\"$NAME$\" wordt permanent van je computer verwijderd.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Verwijderen" },
+  "dialogCleanAllTitle": { "message": "Volledige downloadgeschiedenis wissen?" },
+  "dialogCleanAllBody": {
+    "message": "Alle voltooide en mislukte items ($COUNT$) worden uit de lijst verwijderd. Bestanden op je schijf blijven behouden.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Alles wissen" },
+  "dialogCancelAllTitle": { "message": "Alle actieve downloads annuleren?" },
+  "dialogCancelAllBody": {
+    "message": "$COUNT$ lopende downloads worden geannuleerd.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "Alles annuleren" },
+
+  "settingsTitle": { "message": "Downloadinstellingen" },
+  "settingHideNativeTitle": { "message": "Standaard Chrome-downloadballon verbergen" },
+  "settingHideNativeDesc": { "message": "Gebruik alleen deze downloadbeheerder" },
+  "settingOpenPopupOnCompleteTitle": { "message": "Pop-up automatisch openen bij voltooiing" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Opent de ballon automatisch wanneer Chrome actief is" },
+  "settingShowBadgeTitle": { "message": "Voortgangspercentage op pictogram tonen" },
+  "settingShowBadgeDesc": { "message": "Toont live percentage tijdens het downloaden" },
+  "settingNotifyCompleteTitle": { "message": "Melding tonen wanneer download klaar is" },
+  "settingNotifyCompleteDesc": { "message": "Stuurt een bureaubladmelding" },
+  "settingNotifyErrorTitle": { "message": "Melding bij fout of beveiligingswaarschuwing" },
+  "settingNotifyErrorDesc": { "message": "Waarschuwt bij mislukte downloads of vereiste controle" },
+  "settingRedirectDownloadsTitle": { "message": "Ctrl+J (chrome://downloads) hierheen omleiden" },
+  "settingRedirectDownloadsDesc": { "message": "Gebruikt optionele tabbladrechten in plaats van de standaardpagina" },
+  "settingThemeTitle": { "message": "Weergave" },
+  "settingThemeDesc": { "message": "Past zich automatisch aan het Chrome-thema aan" },
+  "themeSystem": { "message": "Apparaat- / Chrome-standaard" },
+  "themeDark": { "message": "Donker" },
+  "themeLight": { "message": "Licht" },
+  "settingShortcutsTitle": { "message": "Sneltoetsen" },
+  "settingShortcutsDesc": { "message": "Pop-up: Alt+J • Volledig tabblad: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Sneltoetsen" },
+
+  "toastNoLink": { "message": "Geen link om te kopiëren" },
+  "toastUrlCopied": { "message": "Downloadlink gekopieerd" },
+  "toastDirectUrlCopied": { "message": "Doorverwezen link gekopieerd" },
+  "toastUrlsCopiedCount": {
+    "message": "$COUNT$ links gekopieerd naar klembord",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Bronpaginalink gekopieerd" },
+  "toastPathCopied": { "message": "Bestandspad gekopieerd" },
+  "toastTempLinkRetry": { "message": "Tijdelijke link kan niet opnieuw worden gedownload" },
+  "toastDownloadRestarted": { "message": "Download opnieuw gestart" },
+  "toastDownloadFailed": { "message": "Kan download niet starten" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$ download(s) gestart",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$ gestart, $FAILED$ mislukt",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "Bestandsnaam bevat ongeldige tekens" },
+  "toastInvalidUrl": { "message": "Ongeldige URL" },
+  "toastFileDeleteFailed": { "message": "Kan bestand niet verwijderen (mogelijk in gebruik)" },
+  "toastFileDeleted": { "message": "Bestand verwijderd van schijf" },
+  "toastOpenFileFailed": { "message": "Kan bestand niet openen (verplaatst of verwijderd)" },
+  "toastEraseFailed": { "message": "Actieve download kan niet uit de lijst worden verwijderd" },
+  "toastCleanedCount": {
+    "message": "$COUNT$ item(s) uit lijst gewist",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Niets om te wissen" },
+  "toastExported": {
+    "message": "$COUNT$ item(s) geëxporteerd",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Niets om te exporteren" },
+  "toastPausedAll": { "message": "Actieve downloads gepauzeerd" },
+  "toastResumedAll": { "message": "Gepauzeerde downloads hervat" },
+  "toastCanceledAll": { "message": "Actieve downloads geannuleerd" },
+  "toastTabsPermissionDenied": { "message": "Tabbladtoestemming niet verleend" },
+  "toastSelectItemLabel": { "message": "Item selecteren" }
+}

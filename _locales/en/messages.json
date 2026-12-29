@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "Downloads" },
+  "extShortName": { "message": "Downloads" },
+  "extDescription": { "message": "Authentic Chrome Material 3 download manager with 1-click link copying, smart filters, and full control." },
+  "actionDefaultTitle": { "message": "Downloads (Alt+J)" },
+  "cmdOpenPopup": { "message": "Open recent downloads popup" },
+  "cmdOpenFullManager": { "message": "Open full download history in a tab" },
+
+  "ctxDownloadLink": { "message": "Download link" },
+  "ctxOpenFullManager": { "message": "Show full download history" },
+  "ctxOpenDefaultFolder": { "message": "Open downloads folder" },
+
+  "notifCompleteTitle": { "message": "Download complete" },
+  "notifFailedTitle": { "message": "Download failed" },
+  "notifDangerTitle": { "message": "Security warning" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Action required",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "Downloaded file" },
+
+  "popupTitle": { "message": "Recent downloads" },
+  "tabTitle": { "message": "Downloads" },
+  "btnSearchFilterTitle": { "message": "Search and filter" },
+  "btnNewDownloadTitle": { "message": "Start new download from URL" },
+  "btnNewDownload": { "message": "New download" },
+  "btnMoreActionsTitle": { "message": "More actions" },
+  "btnCloseTitle": { "message": "Close" },
+  "btnOpenFolderTitle": { "message": "Open downloads folder" },
+  "btnClearSearchTitle": { "message": "Clear search" },
+  "searchPlaceholder": { "message": "Search downloads" },
+  "btnShowAllHistory": { "message": "Show all download history" },
+  "btnSelectModeTitle": { "message": "Multi-select" },
+
+  "activeCountSingle": { "message": "1 download in progress" },
+  "activeCountMulti": {
+    "message": "$COUNT$ downloads in progress",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Pause all" },
+  "btnResumeAll": { "message": "Resume all" },
+  "btnCancelAll": { "message": "Cancel all" },
+
+  "catAll": { "message": "All" },
+  "catActive": { "message": "Active" },
+  "catFailed": { "message": "Failed" },
+  "catMissing": { "message": "Deleted" },
+  "catArchive": { "message": "Archives" },
+  "catApp": { "message": "Apps" },
+  "catMedia": { "message": "Media" },
+  "catImage": { "message": "Images" },
+  "catDoc": { "message": "Documents" },
+  "catOther": { "message": "Other" },
+
+  "sortLabel": { "message": "Sort" },
+  "sortDateDesc": { "message": "Newest" },
+  "sortDateAsc": { "message": "Oldest" },
+  "sortSizeDesc": { "message": "Largest" },
+  "sortSizeAsc": { "message": "Smallest" },
+  "sortNameAsc": { "message": "Name (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$ selected",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Select all" },
+  "btnClearSelection": { "message": "Clear" },
+  "btnCopySelectedLinks": { "message": "Copy links" },
+  "btnRemoveSelected": { "message": "Remove from list" },
+  "btnExportSelected": { "message": "Export" },
+
+  "newDlHeading": { "message": "Download from URL" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip (one URL per line)" },
+  "newDlFilenamePlaceholder": { "message": "Optional filename (single URL only)" },
+  "newDlFilenameDisabledMulti": { "message": "Filename is automatic for multiple URLs" },
+  "btnStartDownload": { "message": "Download" },
+
+  "menuOpenFolder": { "message": "Open downloads folder" },
+  "menuToggleSelect": { "message": "Multi-select" },
+  "menuExitSelect": { "message": "Exit multi-select" },
+  "menuExportUrls": { "message": "Export links (.txt)" },
+  "menuExportCsv": { "message": "Export history (.csv)" },
+  "menuCleanCompleted": { "message": "Clear completed from list" },
+  "menuCleanMissing": { "message": "Clear deleted files from list" },
+  "menuCleanFailed": { "message": "Clear canceled & failed" },
+  "menuCleanAll": { "message": "Clear all" },
+  "menuSettings": { "message": "Settings" },
+
+  "itemPause": { "message": "Pause" },
+  "itemResume": { "message": "Resume" },
+  "itemCancel": { "message": "Cancel" },
+  "itemKeepDanger": { "message": "Keep dangerous file" },
+  "itemKeepShort": { "message": "Keep" },
+  "itemDiscardShort": { "message": "Discard" },
+  "itemOpenFile": { "message": "Open file" },
+  "itemShowFolder": { "message": "Show in folder" },
+  "itemCopyUrl": { "message": "Copy download link" },
+  "itemCopyDirectUrl": { "message": "Copy redirected (CDN) link" },
+  "itemCopyReferrer": { "message": "Copy source page link" },
+  "itemOpenReferrer": { "message": "Open source page in new tab" },
+  "itemCopyPath": { "message": "Copy file path" },
+  "itemRetry": { "message": "Retry download" },
+  "itemErase": { "message": "Remove from list" },
+  "itemDeleteDisk": { "message": "Delete file from disk" },
+
+  "emptyDefault": { "message": "Files you download appear here" },
+  "emptyFiltered": { "message": "No downloads match your search or filter" },
+  "groupInProgress": { "message": "In progress" },
+  "groupToday": { "message": "Today" },
+  "groupYesterday": { "message": "Yesterday" },
+  "groupOlder": { "message": "Older" },
+
+  "statusScanning": { "message": "Scanning for safety…" },
+  "statusActionRequired": { "message": "Unverified or potentially dangerous file" },
+  "statusBlocked": { "message": "Blocked for security" },
+  "statusPaused": { "message": "Paused" },
+  "statusVerifying": { "message": "Verifying…" },
+  "statusDeleted": { "message": "Deleted" },
+  "statusCompleted": { "message": "Completed" },
+  "statusFailed": { "message": "Failed" },
+  "statusDownloading": { "message": "Downloading…" },
+
+  "etaSeconds": {
+    "message": "$SECONDS$ sec left",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "$MINUTES$ min left",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "$HOURS$ hr left",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "$HOURS$ hr $MINUTES$ min left",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/s",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "browser data" },
+  "hostData": { "message": "data URI" },
+  "sourceFallback": { "message": "source" },
+
+  "tooltipCopyUrl": {
+    "message": "Click to copy download link:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Source page: $REFERRER$\n• Click: Copy source link\n• Shift+Click: Open page",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Show more ($COUNT$ remaining)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ more items — view full history",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ items",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ items • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "Canceled" },
+  "errUserShutdown": { "message": "Interrupted by shutdown" },
+  "errNetworkFailed": { "message": "Network error" },
+  "errNetworkTimeout": { "message": "Network timeout" },
+  "errNetworkDisconnected": { "message": "Disconnected" },
+  "errNetworkServerDown": { "message": "Server unreachable" },
+  "errServerFailed": { "message": "Server error" },
+  "errServerNoRange": { "message": "Cannot resume" },
+  "errServerBadContent": { "message": "File not found" },
+  "errServerUnauthorized": { "message": "Authorization required" },
+  "errServerForbidden": { "message": "Access forbidden" },
+  "errFileNoSpace": { "message": "Insufficient disk space" },
+  "errFileAccessDenied": { "message": "Access denied" },
+  "errFileBlocked": { "message": "Blocked by Chrome" },
+  "errFileSecurityCheckFailed": { "message": "Security check failed" },
+  "errFileVirusInfected": { "message": "Virus detected" },
+
+  "dialogCancel": { "message": "Cancel" },
+  "dialogDeleteTitle": { "message": "Delete file from disk?" },
+  "dialogDeleteBody": {
+    "message": "\"$NAME$\" will be permanently deleted from your computer.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Delete" },
+  "dialogCleanAllTitle": { "message": "Clear all download history?" },
+  "dialogCleanAllBody": {
+    "message": "All completed and failed entries ($COUNT$ items) will be removed from the list. Files on your computer will not be deleted.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Clear all" },
+  "dialogCancelAllTitle": { "message": "Cancel all active downloads?" },
+  "dialogCancelAllBody": {
+    "message": "$COUNT$ in-progress downloads will be canceled.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "Cancel all" },
+
+  "settingsTitle": { "message": "Download settings" },
+  "settingHideNativeTitle": { "message": "Hide Chrome's default download bubble" },
+  "settingHideNativeDesc": { "message": "Use only this download manager" },
+  "settingOpenPopupOnCompleteTitle": { "message": "Auto-open popup when download completes" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Automatically opens the bubble when Chrome is focused" },
+  "settingShowBadgeTitle": { "message": "Show progress percentage on toolbar icon" },
+  "settingShowBadgeDesc": { "message": "Displays live percentage badge during downloads" },
+  "settingNotifyCompleteTitle": { "message": "Notify when download completes" },
+  "settingNotifyCompleteDesc": { "message": "Sends a desktop notification" },
+  "settingNotifyErrorTitle": { "message": "Notify on error or security warning" },
+  "settingNotifyErrorDesc": { "message": "Alerts when a download fails or needs review" },
+  "settingRedirectDownloadsTitle": { "message": "Redirect Ctrl+J (chrome://downloads) here" },
+  "settingRedirectDownloadsDesc": { "message": "Uses optional tabs permission to replace Chrome's downloads page" },
+  "settingThemeTitle": { "message": "Appearance" },
+  "settingThemeDesc": { "message": "Matches Chrome theme automatically" },
+  "themeSystem": { "message": "Device / Chrome default" },
+  "themeDark": { "message": "Dark" },
+  "themeLight": { "message": "Light" },
+  "settingShortcutsTitle": { "message": "Keyboard shortcuts" },
+  "settingShortcutsDesc": { "message": "Popup: Alt+J • Full tab: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Shortcuts" },
+
+  "toastNoLink": { "message": "No link to copy" },
+  "toastUrlCopied": { "message": "Download link copied" },
+  "toastDirectUrlCopied": { "message": "Redirected link copied" },
+  "toastUrlsCopiedCount": {
+    "message": "$COUNT$ links copied to clipboard",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Source page link copied" },
+  "toastPathCopied": { "message": "File path copied" },
+  "toastTempLinkRetry": { "message": "Temporary link cannot be retried" },
+  "toastDownloadRestarted": { "message": "Download restarted" },
+  "toastDownloadFailed": { "message": "Could not start download" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$ download(s) started",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$ started, $FAILED$ failed",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "Filename contains invalid characters" },
+  "toastInvalidUrl": { "message": "Invalid URL" },
+  "toastFileDeleteFailed": { "message": "Could not delete file (may be in use)" },
+  "toastFileDeleted": { "message": "File deleted from disk" },
+  "toastOpenFileFailed": { "message": "Could not open file (it may have been moved or deleted)" },
+  "toastEraseFailed": { "message": "Active download cannot be removed from list" },
+  "toastCleanedCount": {
+    "message": "$COUNT$ item(s) cleared from list",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Nothing to clear" },
+  "toastExported": {
+    "message": "$COUNT$ item(s) exported",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Nothing to export" },
+  "toastPausedAll": { "message": "Active downloads paused" },
+  "toastResumedAll": { "message": "Paused downloads resumed" },
+  "toastCanceledAll": { "message": "Active downloads canceled" },
+  "toastTabsPermissionDenied": { "message": "Tabs permission was not granted" },
+  "toastSelectItemLabel": { "message": "Select item" }
+}

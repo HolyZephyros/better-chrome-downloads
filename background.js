@@ -1,9 +1,12 @@
-// İndirilenler - Backend Service Worker (xinghaix-style projection & reconcile architecture)
+// İndirilenler / Downloads - Backend Service Worker (projection & reconcile architecture)
 
 const DEFAULT_SETTINGS = {
   hideNativeBubble: true,
+  openPopupOnComplete: true,
   showBadge: true,
   notifyOnComplete: false,
+  notifyOnError: true,
+  redirectDownloadsPage: false,
   theme: 'system',
   resolvedLight: false
 };
@@ -12,8 +15,9 @@ const PROJECTION_KEY = 'downloads_projection';
 const ACTIVE_RECONCILE_ALARM = 'active-downloads-reconcile';
 const ACTIVE_POLL_MS = 500;
 const UI_DISABLE_THROTTLE_MS = 5000;
+const OFFSCREEN_URL = 'offscreen.html';
 
-// Chrome Safe Browsing / Enterprise danger states (from xinghaix downloadDanger.js)
+// Chrome Safe Browsing / Enterprise danger states
 const SAFE_DANGER_TYPES = new Set([
   'safe',
   'accepted',
@@ -42,18 +46,54 @@ const BLOCKED_DANGER_ERRORS = new Set([
   'FILE_VIRUS_INFECTED'
 ]);
 
+const ERROR_I18N_KEYS = {
+  USER_CANCELED: 'errUserCanceled',
+  USER_SHUTDOWN: 'errUserShutdown',
+  NETWORK_FAILED: 'errNetworkFailed',
+  NETWORK_TIMEOUT: 'errNetworkTimeout',
+  NETWORK_DISCONNECTED: 'errNetworkDisconnected',
+  NETWORK_SERVER_DOWN: 'errNetworkServerDown',
+  SERVER_FAILED: 'errServerFailed',
+  SERVER_NO_RANGE: 'errServerNoRange',
+  SERVER_BAD_CONTENT: 'errServerBadContent',
+  SERVER_UNAUTHORIZED: 'errServerUnauthorized',
+  SERVER_FORBIDDEN: 'errServerForbidden',
+  FILE_NO_SPACE: 'errFileNoSpace',
+  FILE_ACCESS_DENIED: 'errFileAccessDenied',
+  FILE_BLOCKED: 'errFileBlocked',
+  FILE_SECURITY_CHECK_FAILED: 'errFileSecurityCheckFailed',
+  FILE_VIRUS_INFECTED: 'errFileVirusInfected'
+};
+
+function t(key, subs) {
+  try {
+    const msg = chrome.i18n.getMessage(key, subs);
+    return msg || key;
+  } catch {
+    return key;
+  }
+}
+
 // Runtime state
-const speedSamples = new Map();   // id -> Array<{ t: number, b: number }>
-const computedSpeeds = new Map(); // id -> bytesPerSec
+const speedSamples = new Map();     // id -> Array<{ t: number, b: number }>
+const computedSpeeds = new Map();   // id -> bytesPerSec
 const pendingRefreshIds = new Set();
+const pendingRemovedIds = new Set();
+const notifiedDangerIds = new Set();
+const redirectingTabIds = new Set();
 
 let refreshQueueTimer = null;
 let activePollTimer = null;
 let activePollInFlight = false;
 let clearCheckTimer = null;
+let offscreenCloseTimer = null;
+let offscreenInFlight = false;
 let lastUiApplyAt = 0;
+let lastAutoPopupAt = 0;
 let lastIconKey = '';
 let projectionSeq = 0;
+let initPromise = null;
+let contextMenuChain = Promise.resolve();
 
 function getDangerStatus(item) {
   if (!item) return 'safe';
@@ -66,10 +106,11 @@ function getDangerStatus(item) {
 }
 
 function extractBaseName(pathOrUrl) {
-  if (!pathOrUrl) return 'İndirilen dosya';
+  const fallback = t('defaultFileName');
+  if (!pathOrUrl) return fallback;
   const cleaned = String(pathOrUrl).split('?')[0].split('#')[0];
   const parts = cleaned.replace(/\\/g, '/').split('/');
-  const last = parts[parts.length - 1] || 'İndirilen dosya';
+  const last = parts[parts.length - 1] || fallback;
   try {
     return decodeURIComponent(last);
   } catch {
@@ -85,6 +126,7 @@ function normalizeDownloadItem(item) {
     state: item.state || 'in_progress',
     filename: item.filename || '',
     basename: extractBaseName(item.filename || item.finalUrl || item.url),
+    mime: item.mime || '',
     url: item.url || '',
     finalUrl: item.finalUrl || item.url || '',
     referrer: item.referrer || '',
@@ -126,7 +168,7 @@ async function ensureNativeUiState(force = false) {
       await chrome.downloads.setUiOptions({ enabled: shouldEnableNative });
       return;
     } catch (err) {
-      console.warn('setUiOptions hatası:', err);
+      console.warn('setUiOptions error:', err);
     }
   }
 }
@@ -167,27 +209,106 @@ async function setToolbarIconState(stateKey, isLight) {
   }
 }
 
-function setupContextMenus() {
-  chrome.contextMenus.removeAll(() => {
-    void chrome.runtime.lastError;
-    chrome.contextMenus.create({
-      id: 'quick-download-media',
-      title: 'Bağlantıyı indir',
-      contexts: ['link', 'image', 'video', 'audio']
-    }, () => void chrome.runtime.lastError);
+async function hasOffscreenDocument() {
+  if (chrome.runtime && typeof chrome.runtime.getContexts === 'function') {
+    try {
+      const contexts = await chrome.runtime.getContexts({
+        contextTypes: ['OFFSCREEN_DOCUMENT'],
+        documentUrls: [chrome.runtime.getURL(OFFSCREEN_URL)]
+      });
+      return contexts.length > 0;
+    } catch {
+      // Fallback below
+    }
+  }
+  if (chrome.offscreen && typeof chrome.offscreen.hasDocument === 'function') {
+    try {
+      return await chrome.offscreen.hasDocument();
+    } catch {
+      return false;
+    }
+  }
+  return false;
+}
 
-    chrome.contextMenus.create({
-      id: 'open-full-manager',
-      title: 'Tüm indirme geçmişini göster',
-      contexts: ['action']
-    }, () => void chrome.runtime.lastError);
+async function closeOffscreenDocumentSafe() {
+  if (offscreenCloseTimer) {
+    clearTimeout(offscreenCloseTimer);
+    offscreenCloseTimer = null;
+  }
+  offscreenInFlight = false;
+  if (!chrome.offscreen || typeof chrome.offscreen.closeDocument !== 'function') return;
+  try {
+    if (await hasOffscreenDocument()) {
+      await chrome.offscreen.closeDocument();
+    }
+  } catch {
+    // Already closed
+  }
+}
 
-    chrome.contextMenus.create({
-      id: 'open-default-folder',
-      title: 'İndirilenler klasörünü aç',
-      contexts: ['action']
-    }, () => void chrome.runtime.lastError);
+async function detectSystemThemeViaOffscreen() {
+  if (!chrome.offscreen || typeof chrome.offscreen.createDocument !== 'function') return;
+  if (offscreenInFlight) return;
+
+  const settings = await getSettings();
+  if (settings.theme !== 'system') return;
+
+  offscreenInFlight = true;
+  try {
+    if (await hasOffscreenDocument()) {
+      await closeOffscreenDocumentSafe();
+      offscreenInFlight = true;
+    }
+    await chrome.offscreen.createDocument({
+      url: OFFSCREEN_URL,
+      reasons: ['MATCH_MEDIA'],
+      justification: 'Detect Chrome/OS light or dark color scheme to set matching toolbar icon.'
+    });
+    offscreenCloseTimer = setTimeout(() => {
+      closeOffscreenDocumentSafe().catch(() => {});
+    }, 3000);
+  } catch {
+    offscreenInFlight = false;
+  }
+}
+
+function createContextMenuItem(props) {
+  return new Promise((resolve) => {
+    chrome.contextMenus.create(props, () => {
+      void chrome.runtime.lastError;
+      resolve();
+    });
   });
+}
+
+function setupContextMenus() {
+  contextMenuChain = contextMenuChain
+    .then(() => new Promise((resolve) => {
+      chrome.contextMenus.removeAll(() => {
+        void chrome.runtime.lastError;
+        resolve();
+      });
+    }))
+    .then(async () => {
+      await createContextMenuItem({
+        id: 'quick-download-media',
+        title: t('ctxDownloadLink'),
+        contexts: ['link', 'image', 'video', 'audio']
+      });
+      await createContextMenuItem({
+        id: 'open-full-manager',
+        title: t('ctxOpenFullManager'),
+        contexts: ['action']
+      });
+      await createContextMenuItem({
+        id: 'open-default-folder',
+        title: t('ctxOpenDefaultFolder'),
+        contexts: ['action']
+      });
+    })
+    .catch(() => {});
+  return contextMenuChain;
 }
 
 async function openOrFocusFullManager() {
@@ -201,6 +322,45 @@ async function openOrFocusFullManager() {
     }
   } else {
     await chrome.tabs.create({ url: targetUrl });
+  }
+}
+
+async function tryAutoOpenPopupOnComplete(item) {
+  if (!chrome.action || typeof chrome.action.openPopup !== 'function') return;
+
+  // Skip our own extension blob exports (e.g. .txt / .csv export)
+  const extBlobPrefix = `blob:${chrome.runtime.getURL('')}`;
+  if (item && typeof item.url === 'string' && item.url.startsWith(extBlobPrefix)) return;
+
+  const now = Date.now();
+  if (now - lastAutoPopupAt < 1500) return;
+
+  try {
+    // Skip if popup is already open
+    if (chrome.runtime && typeof chrome.runtime.getContexts === 'function') {
+      const popups = await chrome.runtime.getContexts({ contextTypes: ['POPUP'] });
+      if (popups.length > 0) return;
+    }
+
+    const win = await chrome.windows.getLastFocused({ windowTypes: ['normal'] });
+    if (!win || !win.focused) return;
+
+    // Skip if user is already actively viewing our full manager tab in that window
+    const ownTabs = await chrome.tabs.query({
+      windowId: win.id,
+      active: true,
+      url: chrome.runtime.getURL('manager.html*')
+    });
+    if (ownTabs && ownTabs.length > 0) return;
+
+    lastAutoPopupAt = now;
+    try {
+      await chrome.action.openPopup({ windowId: win.id });
+    } catch {
+      await chrome.action.openPopup();
+    }
+  } catch {
+    // Window unfocused, another popup open, or unsupported Chrome version (<127)
   }
 }
 
@@ -260,7 +420,11 @@ async function syncActiveAlarm(hasActive) {
   try {
     const existing = await chrome.alarms.get(ACTIVE_RECONCILE_ALARM);
     if (hasActive && !existing) {
-      chrome.alarms.create(ACTIVE_RECONCILE_ALARM, { periodInMinutes: 0.5 });
+      try {
+        await chrome.alarms.create(ACTIVE_RECONCILE_ALARM, { periodInMinutes: 0.5 });
+      } catch {
+        await chrome.alarms.create(ACTIVE_RECONCILE_ALARM, { periodInMinutes: 1 });
+      }
     } else if (!hasActive && existing) {
       await chrome.alarms.clear(ACTIVE_RECONCILE_ALARM);
     }
@@ -319,6 +483,11 @@ async function reconcileActiveDownloads(justCompleted = false, removedIds = []) 
     if (!activeIds.has(id)) {
       speedSamples.delete(id);
       computedSpeeds.delete(id);
+    }
+  }
+  for (const id of Array.from(notifiedDangerIds)) {
+    if (!activeIds.has(id)) {
+      notifiedDangerIds.delete(id);
     }
   }
 
@@ -381,28 +550,43 @@ async function reconcileActiveDownloads(justCompleted = false, removedIds = []) 
 function queueDownloadRefresh(id, completedNow = false) {
   if (typeof id === 'number') pendingRefreshIds.add(id);
   if (completedNow) {
-    reconcileActiveDownloads(true).catch(() => {});
+    const removedBatch = Array.from(pendingRemovedIds);
+    pendingRemovedIds.clear();
+    reconcileActiveDownloads(true, removedBatch).catch(() => {});
     return;
   }
   if (refreshQueueTimer) return;
   refreshQueueTimer = setTimeout(() => {
     refreshQueueTimer = null;
     pendingRefreshIds.clear();
-    reconcileActiveDownloads(false).catch(() => {});
+    const removedBatch = Array.from(pendingRemovedIds);
+    pendingRemovedIds.clear();
+    reconcileActiveDownloads(false, removedBatch).catch(() => {});
   }, 80);
 }
 
-async function initializeServiceWorker() {
-  const stored = await chrome.storage.local.get('settings');
-  if (!stored.settings) {
-    await chrome.storage.local.set({ settings: DEFAULT_SETTINGS });
-  }
-  await ensureNativeUiState(true);
-  setupContextMenus();
-  await reconcileActiveDownloads(false);
+function initializeServiceWorker() {
+  if (initPromise) return initPromise;
+  initPromise = (async () => {
+    try {
+      const stored = await chrome.storage.local.get('settings');
+      if (!stored.settings) {
+        await chrome.storage.local.set({ settings: DEFAULT_SETTINGS });
+      }
+      await ensureNativeUiState(true);
+      await setupContextMenus();
+      await reconcileActiveDownloads(false);
+    } catch (err) {
+      console.warn('initializeServiceWorker error:', err);
+    }
+    detectSystemThemeViaOffscreen().catch(() => {});
+  })().finally(() => {
+    initPromise = null;
+  });
+  return initPromise;
 }
 
-// Service Worker Lifecycle (xinghaix pattern)
+// Service Worker Lifecycle
 self.addEventListener('install', () => {
   self.skipWaiting();
 });
@@ -423,6 +607,7 @@ chrome.runtime.onInstalled.addListener(() => {
 chrome.runtime.onStartup.addListener(() => {
   ensureNativeUiState(true).catch(() => {});
   reconcileActiveDownloads(false).catch(() => {});
+  detectSystemThemeViaOffscreen().catch(() => {});
 });
 
 chrome.storage.onChanged.addListener((changes, area) => {
@@ -438,6 +623,55 @@ chrome.alarms.onAlarm.addListener((alarm) => {
   }
 });
 
+// Sync setting if optional 'tabs' permission is revoked externally
+if (chrome.permissions && chrome.permissions.onRemoved) {
+  chrome.permissions.onRemoved.addListener(async (perms) => {
+    if (perms && Array.isArray(perms.permissions) && perms.permissions.includes('tabs')) {
+      const settings = await getSettings();
+      if (settings.redirectDownloadsPage) {
+        await chrome.storage.local.set({
+          settings: { ...settings, redirectDownloadsPage: false }
+        });
+      }
+    }
+  });
+}
+
+// Optional Ctrl+J / chrome://downloads redirect (only active when user opts in & grants tabs permission)
+if (chrome.tabs && chrome.tabs.onUpdated) {
+  chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
+    const url = changeInfo.url || (tab && tab.url) || '';
+    if (!url || !/^chrome:\/\/downloads(?:\/|\?|#|$)/i.test(url)) return;
+    if (redirectingTabIds.has(tabId)) return;
+
+    redirectingTabIds.add(tabId);
+    (async () => {
+      try {
+        const settings = await getSettings();
+        if (!settings.redirectDownloadsPage) return;
+
+        const targetUrl = chrome.runtime.getURL('manager.html?mode=tab');
+        const existing = await chrome.tabs.query({ url: chrome.runtime.getURL('manager.html*') });
+        const otherTab = existing.find((item) => item.id !== tabId);
+
+        if (otherTab) {
+          await chrome.tabs.update(otherTab.id, { active: true });
+          if (otherTab.windowId) {
+            await chrome.windows.update(otherTab.windowId, { focused: true });
+          }
+          await chrome.tabs.remove(tabId).catch(() => {});
+        } else {
+          await chrome.tabs.update(tabId, { url: targetUrl });
+        }
+      } catch {
+        // Tab may already be closed or permission revoked
+      } finally {
+        setTimeout(() => redirectingTabIds.delete(tabId), 500);
+      }
+    })();
+  });
+}
+
 // Download Listeners
 chrome.downloads.onCreated.addListener((item) => {
   ensureNativeUiState(false).catch(() => {});
@@ -447,26 +681,69 @@ chrome.downloads.onCreated.addListener((item) => {
 chrome.downloads.onErased.addListener((downloadId) => {
   speedSamples.delete(downloadId);
   computedSpeeds.delete(downloadId);
-  reconcileActiveDownloads(false, [downloadId]).catch(() => {});
+  notifiedDangerIds.delete(downloadId);
+  pendingRemovedIds.add(downloadId);
+  queueDownloadRefresh(null, false);
 });
 
 chrome.downloads.onChanged.addListener(async (delta) => {
   const completedNow = Boolean(delta.state && delta.state.current === 'complete');
+  const interruptedNow = Boolean(delta.state && delta.state.current === 'interrupted');
+  const dangerChanged = Boolean(delta.danger && delta.danger.current);
+
   queueDownloadRefresh(delta.id, completedNow);
 
-  if (completedNow) {
-    const settings = await getSettings();
-    if (settings.notifyOnComplete) {
-      const items = await chrome.downloads.search({ id: delta.id });
-      if (items && items[0]) {
-        const name = extractBaseName(items[0].filename || items[0].finalUrl || items[0].url);
+  if (!completedNow && !interruptedNow && !dangerChanged) return;
+
+  const settings = await getSettings();
+
+  if (completedNow && (settings.notifyOnComplete || settings.openPopupOnComplete)) {
+    const items = await chrome.downloads.search({ id: delta.id });
+    const item = items && items[0];
+    if (item) {
+      if (settings.notifyOnComplete) {
+        const name = extractBaseName(item.filename || item.finalUrl || item.url);
         chrome.notifications.create(`dl-done-${delta.id}`, {
           type: 'basic',
           iconUrl: 'icons/icon128.png',
-          title: 'İndirme tamamlandı',
+          title: t('notifCompleteTitle'),
           message: name
         });
       }
+      if (settings.openPopupOnComplete) {
+        tryAutoOpenPopupOnComplete(item).catch(() => {});
+      }
+    }
+  }
+
+  if (interruptedNow && settings.notifyOnError) {
+    const items = await chrome.downloads.search({ id: delta.id });
+    const item = items && items[0];
+    if (item && item.error !== 'USER_CANCELED' && item.error !== 'USER_SHUTDOWN') {
+      const name = extractBaseName(item.filename || item.finalUrl || item.url);
+      const errKey = ERROR_I18N_KEYS[item.error];
+      const errLabel = errKey ? t(errKey) : t('statusFailed');
+      chrome.notifications.create(`dl-err-${delta.id}`, {
+        type: 'basic',
+        iconUrl: 'icons/icon128.png',
+        title: t('notifFailedTitle'),
+        message: `${name} — ${errLabel}`
+      });
+    }
+  }
+
+  if (dangerChanged && settings.notifyOnError && !notifiedDangerIds.has(delta.id)) {
+    const items = await chrome.downloads.search({ id: delta.id });
+    const item = items && items[0];
+    if (item && getDangerStatus(item) === 'action_required') {
+      notifiedDangerIds.add(delta.id);
+      const name = extractBaseName(item.filename || item.finalUrl || item.url);
+      chrome.notifications.create(`dl-danger-${delta.id}`, {
+        type: 'basic',
+        iconUrl: 'icons/icon128.png',
+        title: t('notifDangerTitle'),
+        message: t('notifDangerBody', [name])
+      });
     }
   }
 });
@@ -496,13 +773,35 @@ chrome.notifications.onClicked.addListener((notifId) => {
     if (!Number.isNaN(id)) {
       chrome.downloads.show(id);
     }
-    chrome.notifications.clear(notifId);
+  } else if (notifId.startsWith('dl-err-') || notifId.startsWith('dl-danger-')) {
+    openOrFocusFullManager();
   }
+  chrome.notifications.clear(notifId);
 });
 
-// RPC Message Handler for Popup & Tab
+// RPC Message Handler for Popup, Tab & Offscreen
 chrome.runtime.onMessage.addListener((msg, _sender, sendResponse) => {
   if (!msg || typeof msg !== 'object') return false;
+
+  if (msg.type === 'OFFSCREEN_THEME_RESULT') {
+    (async () => {
+      const settings = await getSettings();
+      const isLight = Boolean(msg.isLight);
+      if (settings.resolvedLight !== isLight) {
+        await chrome.storage.local.set({
+          settings: { ...settings, resolvedLight: isLight }
+        });
+      } else {
+        await reconcileActiveDownloads(false);
+      }
+      await closeOffscreenDocumentSafe();
+      sendResponse({ ok: true });
+    })().catch(() => {
+      closeOffscreenDocumentSafe().catch(() => {});
+      sendResponse({ ok: false });
+    });
+    return true;
+  }
 
   if (msg.type === 'GET_SNAPSHOT') {
     getDownloadSnapshot(msg.query || null)

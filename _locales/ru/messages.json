@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "Загрузки" },
+  "extShortName": { "message": "Загрузки" },
+  "extDescription": { "message": "Менеджер загрузок в стиле Chrome Material 3: копирование ссылки в 1 клик, умные фильтры и полный контроль." },
+  "actionDefaultTitle": { "message": "Загрузки (Alt+J)" },
+  "cmdOpenPopup": { "message": "Открыть окно недавних загрузок" },
+  "cmdOpenFullManager": { "message": "Открыть полную историю загрузок во вкладке" },
+
+  "ctxDownloadLink": { "message": "Скачать ссылку" },
+  "ctxOpenFullManager": { "message": "Показать всю историю загрузок" },
+  "ctxOpenDefaultFolder": { "message": "Открыть папку загрузок" },
+
+  "notifCompleteTitle": { "message": "Загрузка завершена" },
+  "notifFailedTitle": { "message": "Ошибка загрузки" },
+  "notifDangerTitle": { "message": "Предупреждение безопасности" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Требуется действие",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "Загруженный файл" },
+
+  "popupTitle": { "message": "Недавние загрузки" },
+  "tabTitle": { "message": "Загрузки" },
+  "btnSearchFilterTitle": { "message": "Поиск и фильтры" },
+  "btnNewDownloadTitle": { "message": "Начать загрузку по URL" },
+  "btnNewDownload": { "message": "Новая загрузка" },
+  "btnMoreActionsTitle": { "message": "Другие действия" },
+  "btnCloseTitle": { "message": "Закрыть" },
+  "btnOpenFolderTitle": { "message": "Открыть папку загрузок" },
+  "btnClearSearchTitle": { "message": "Очистить поиск" },
+  "searchPlaceholder": { "message": "Поиск в загрузках" },
+  "btnShowAllHistory": { "message": "Показать всю историю загрузок" },
+  "btnSelectModeTitle": { "message": "Множественный выбор" },
+
+  "activeCountSingle": { "message": "Идёт 1 загрузка" },
+  "activeCountMulti": {
+    "message": "Активных загрузок: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Пауза для всех" },
+  "btnResumeAll": { "message": "Возобновить все" },
+  "btnCancelAll": { "message": "Отменить все" },
+
+  "catAll": { "message": "Все" },
+  "catActive": { "message": "Активные" },
+  "catFailed": { "message": "С ошибкой" },
+  "catMissing": { "message": "Удалённые" },
+  "catArchive": { "message": "Архивы" },
+  "catApp": { "message": "Программы" },
+  "catMedia": { "message": "Медиа" },
+  "catImage": { "message": "Картинки" },
+  "catDoc": { "message": "Документы" },
+  "catOther": { "message": "Другое" },
+
+  "sortLabel": { "message": "Сортировка" },
+  "sortDateDesc": { "message": "Сначала новые" },
+  "sortDateAsc": { "message": "Сначала старые" },
+  "sortSizeDesc": { "message": "Сначала большие" },
+  "sortSizeAsc": { "message": "Сначала маленькие" },
+  "sortNameAsc": { "message": "Имя (А–Я)" },
+
+  "selectedCount": {
+    "message": "Выбрано: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Выбрать все" },
+  "btnClearSelection": { "message": "Снять выбор" },
+  "btnCopySelectedLinks": { "message": "Копировать ссылки" },
+  "btnRemoveSelected": { "message": "Удалить из списка" },
+  "btnExportSelected": { "message": "Экспорт" },
+
+  "newDlHeading": { "message": "Скачать по ссылке" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip (по одному URL на строку)" },
+  "newDlFilenamePlaceholder": { "message": "Имя файла (необязательно, для 1 URL)" },
+  "newDlFilenameDisabledMulti": { "message": "Для нескольких URL имена задаются автоматически" },
+  "btnStartDownload": { "message": "Скачать" },
+
+  "menuOpenFolder": { "message": "Открыть папку загрузок" },
+  "menuToggleSelect": { "message": "Множественный выбор" },
+  "menuExitSelect": { "message": "Выйти из выбора" },
+  "menuExportUrls": { "message": "Экспорт ссылок (.txt)" },
+  "menuExportCsv": { "message": "Экспорт истории (.csv)" },
+  "menuCleanCompleted": { "message": "Очистить завершённые" },
+  "menuCleanMissing": { "message": "Очистить удалённые файлы" },
+  "menuCleanFailed": { "message": "Очистить отменённые и с ошибкой" },
+  "menuCleanAll": { "message": "Очистить всё" },
+  "menuSettings": { "message": "Настройки" },
+
+  "itemPause": { "message": "Пауза" },
+  "itemResume": { "message": "Возобновить" },
+  "itemCancel": { "message": "Отменить" },
+  "itemKeepDanger": { "message": "Сохранить опасный файл" },
+  "itemKeepShort": { "message": "Сохранить" },
+  "itemDiscardShort": { "message": "Удалить" },
+  "itemOpenFile": { "message": "Открыть файл" },
+  "itemShowFolder": { "message": "Показать в папке" },
+  "itemCopyUrl": { "message": "Копировать ссылку загрузки" },
+  "itemCopyDirectUrl": { "message": "Копировать прямую ссылку (CDN)" },
+  "itemCopyReferrer": { "message": "Копировать ссылку страницы-источника" },
+  "itemOpenReferrer": { "message": "Открыть страницу-источник в новой вкладке" },
+  "itemCopyPath": { "message": "Копировать путь к файлу" },
+  "itemRetry": { "message": "Скачать снова" },
+  "itemErase": { "message": "Удалить из списка" },
+  "itemDeleteDisk": { "message": "Удалить файл с диска" },
+
+  "emptyDefault": { "message": "Здесь появятся ваши загрузки" },
+  "emptyFiltered": { "message": "Подходящие загрузки не найдены" },
+  "groupInProgress": { "message": "Загружаются" },
+  "groupToday": { "message": "Сегодня" },
+  "groupYesterday": { "message": "Вчера" },
+  "groupOlder": { "message": "Ранее" },
+
+  "statusScanning": { "message": "Проверка безопасности…" },
+  "statusActionRequired": { "message": "Непроверенный или потенциально опасный файл" },
+  "statusBlocked": { "message": "Заблокировано в целях безопасности" },
+  "statusPaused": { "message": "На паузе" },
+  "statusVerifying": { "message": "Проверка…" },
+  "statusDeleted": { "message": "Удалён" },
+  "statusCompleted": { "message": "Завершено" },
+  "statusFailed": { "message": "Ошибка" },
+  "statusDownloading": { "message": "Загрузка…" },
+
+  "etaSeconds": {
+    "message": "Осталось $SECONDS$ сек",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "Осталось $MINUTES$ мин",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "Осталось $HOURS$ ч",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "Осталось $HOURS$ ч $MINUTES$ мин",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/с",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "данные браузера" },
+  "hostData": { "message": "данные URI" },
+  "sourceFallback": { "message": "источник" },
+
+  "tooltipCopyUrl": {
+    "message": "Нажмите, чтобы скопировать ссылку:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Источник: $REFERRER$\n• Клик: Копировать ссылку\n• Shift+Клик: Открыть страницу",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Показать ещё (осталось $COUNT$)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ элементов — открыть всю историю",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "Элементов: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "Элементов: $COUNT$ • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "Отменено" },
+  "errUserShutdown": { "message": "Прервано при закрытии" },
+  "errNetworkFailed": { "message": "Ошибка сети" },
+  "errNetworkTimeout": { "message": "Превышено время ожидания" },
+  "errNetworkDisconnected": { "message": "Соединение прервано" },
+  "errNetworkServerDown": { "message": "Сервер недоступен" },
+  "errServerFailed": { "message": "Ошибка сервера" },
+  "errServerNoRange": { "message": "Невозможно возобновить" },
+  "errServerBadContent": { "message": "Файл не найден" },
+  "errServerUnauthorized": { "message": "Требуется авторизация" },
+  "errServerForbidden": { "message": "Доступ запрещён" },
+  "errFileNoSpace": { "message": "Недостаточно места на диске" },
+  "errFileAccessDenied": { "message": "Отказано в доступе" },
+  "errFileBlocked": { "message": "Заблокировано Chrome" },
+  "errFileSecurityCheckFailed": { "message": "Проверка безопасности не пройдена" },
+  "errFileVirusInfected": { "message": "Обнаружен вирус" },
+
+  "dialogCancel": { "message": "Отмена" },
+  "dialogDeleteTitle": { "message": "Удалить файл с диска?" },
+  "dialogDeleteBody": {
+    "message": "«$NAME$» будет безвозвратно удалён с вашего компьютера.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Удалить" },
+  "dialogCleanAllTitle": { "message": "Очистить всю историю загрузок?" },
+  "dialogCleanAllBody": {
+    "message": "Все завершённые и ошибочные записи ($COUNT$) будут удалены из списка. Файлы на диске сохранятся.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Очистить всё" },
+  "dialogCancelAllTitle": { "message": "Отменить все активные загрузки?" },
+  "dialogCancelAllBody": {
+    "message": "Будет отменено активных загрузок: $COUNT$.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "Отменить все" },
+
+  "settingsTitle": { "message": "Настройки загрузок" },
+  "settingHideNativeTitle": { "message": "Скрыть стандартное окно загрузок Chrome" },
+  "settingHideNativeDesc": { "message": "Использовать только этот менеджер загрузок" },
+  "settingOpenPopupOnCompleteTitle": { "message": "Автоматически открывать окно по завершении" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Открывает окно автоматически, когда Chrome активен" },
+  "settingShowBadgeTitle": { "message": "Показывать процент прогресса на значке" },
+  "settingShowBadgeDesc": { "message": "Отображает текущий процент на панели инструментов" },
+  "settingNotifyCompleteTitle": { "message": "Уведомлять о завершении загрузки" },
+  "settingNotifyCompleteDesc": { "message": "Отправляет системное уведомление" },
+  "settingNotifyErrorTitle": { "message": "Уведомлять об ошибках и угрозах" },
+  "settingNotifyErrorDesc": { "message": "Предупреждает при сбое или необходимости проверки" },
+  "settingRedirectDownloadsTitle": { "message": "Перенаправлять Ctrl+J (chrome://downloads) сюда" },
+  "settingRedirectDownloadsDesc": { "message": "Запрашивает необязательное разрешение вкладок" },
+  "settingThemeTitle": { "message": "Оформление" },
+  "settingThemeDesc": { "message": "Автоматически соответствует теме Chrome" },
+  "themeSystem": { "message": "Системная / по умолчанию" },
+  "themeDark": { "message": "Тёмная" },
+  "themeLight": { "message": "Светлая" },
+  "settingShortcutsTitle": { "message": "Горячие клавиши" },
+  "settingShortcutsDesc": { "message": "Окно: Alt+J • Вкладка: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Клавиши" },
+
+  "toastNoLink": { "message": "Нет ссылки для копирования" },
+  "toastUrlCopied": { "message": "Ссылка загрузки скопирована" },
+  "toastDirectUrlCopied": { "message": "Прямая ссылка скопирована" },
+  "toastUrlsCopiedCount": {
+    "message": "Скопировано ссылок: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Ссылка источника скопирована" },
+  "toastPathCopied": { "message": "Путь к файлу скопирован" },
+  "toastTempLinkRetry": { "message": "Временную ссылку нельзя скачать повторно" },
+  "toastDownloadRestarted": { "message": "Загрузка перезапущена" },
+  "toastDownloadFailed": { "message": "Не удалось начать загрузку" },
+  "toastDownloadsStarted": {
+    "message": "Запущено загрузок: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "Запущено: $STARTED$, ошибок: $FAILED$",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "Имя файла содержит недопустимые символы" },
+  "toastInvalidUrl": { "message": "Некорректный URL" },
+  "toastFileDeleteFailed": { "message": "Не удалось удалить файл (возможно, занят)" },
+  "toastFileDeleted": { "message": "Файл удалён с диска" },
+  "toastOpenFileFailed": { "message": "Не удалось открыть файл (перемещён или удалён)" },
+  "toastEraseFailed": { "message": "Нельзя убрать активную загрузку из списка" },
+  "toastCleanedCount": {
+    "message": "Удалено из списка: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Нечего очищать" },
+  "toastExported": {
+    "message": "Экспортировано: $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Нечего экспортировать" },
+  "toastPausedAll": { "message": "Активные загрузки приостановлены" },
+  "toastResumedAll": { "message": "Загрузки возобновлены" },
+  "toastCanceledAll": { "message": "Активные загрузки отменены" },
+  "toastTabsPermissionDenied": { "message": "Разрешение на вкладки не предоставлено" },
+  "toastSelectItemLabel": { "message": "Выбрать элемент" }
+}

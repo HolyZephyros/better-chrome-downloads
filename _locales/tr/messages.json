@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "İndirilenler" },
+  "extShortName": { "message": "İndirilenler" },
+  "extDescription": { "message": "Chrome Material 3 arayüzüyle birebir uyumlu gelişmiş indirme yöneticisi: tek tıkla bağlantı kopyalama, akıllı filtreler ve tam kontrol." },
+  "actionDefaultTitle": { "message": "İndirilenler (Alt+J)" },
+  "cmdOpenPopup": { "message": "Son indirmeler penceresini aç" },
+  "cmdOpenFullManager": { "message": "Tüm indirme geçmişini sekmede aç" },
+
+  "ctxDownloadLink": { "message": "Bağlantıyı indir" },
+  "ctxOpenFullManager": { "message": "Tüm indirme geçmişini göster" },
+  "ctxOpenDefaultFolder": { "message": "İndirilenler klasörünü aç" },
+
+  "notifCompleteTitle": { "message": "İndirme tamamlandı" },
+  "notifFailedTitle": { "message": "İndirme başarısız" },
+  "notifDangerTitle": { "message": "Güvenlik uyarısı" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Onay gerekiyor",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "İndirilen dosya" },
+
+  "popupTitle": { "message": "Son indirmeler" },
+  "tabTitle": { "message": "İndirilenler" },
+  "btnSearchFilterTitle": { "message": "Ara ve filtrele" },
+  "btnNewDownloadTitle": { "message": "Bağlantıdan yeni indirme başlat" },
+  "btnNewDownload": { "message": "Yeni indirme" },
+  "btnMoreActionsTitle": { "message": "Diğer işlemler" },
+  "btnCloseTitle": { "message": "Kapat" },
+  "btnOpenFolderTitle": { "message": "İndirilenler klasörünü aç" },
+  "btnClearSearchTitle": { "message": "Aramayı temizle" },
+  "searchPlaceholder": { "message": "İndirilenlerde ara" },
+  "btnShowAllHistory": { "message": "Tüm indirme geçmişini göster" },
+  "btnSelectModeTitle": { "message": "Çoklu seçim" },
+
+  "activeCountSingle": { "message": "1 indirme devam ediyor" },
+  "activeCountMulti": {
+    "message": "$COUNT$ indirme devam ediyor",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Tümünü duraklat" },
+  "btnResumeAll": { "message": "Tümünü devam ettir" },
+  "btnCancelAll": { "message": "Tümünü iptal et" },
+
+  "catAll": { "message": "Tümü" },
+  "catActive": { "message": "Aktif" },
+  "catFailed": { "message": "Başarısız" },
+  "catMissing": { "message": "Silinmiş" },
+  "catArchive": { "message": "Arşiv" },
+  "catApp": { "message": "Uygulama" },
+  "catMedia": { "message": "Medya" },
+  "catImage": { "message": "Görsel" },
+  "catDoc": { "message": "Belge" },
+  "catOther": { "message": "Diğer" },
+
+  "sortLabel": { "message": "Sıralama" },
+  "sortDateDesc": { "message": "En yeni" },
+  "sortDateAsc": { "message": "En eski" },
+  "sortSizeDesc": { "message": "En büyük" },
+  "sortSizeAsc": { "message": "En küçük" },
+  "sortNameAsc": { "message": "Ad (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$ seçildi",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Tümünü seç" },
+  "btnClearSelection": { "message": "Temizle" },
+  "btnCopySelectedLinks": { "message": "Bağlantıları kopyala" },
+  "btnRemoveSelected": { "message": "Listeden kaldır" },
+  "btnExportSelected": { "message": "Dışa aktar" },
+
+  "newDlHeading": { "message": "Bağlantıdan indir" },
+  "newDlUrlsPlaceholder": { "message": "https://ornek.com/dosya.zip (her satıra bir bağlantı)" },
+  "newDlFilenamePlaceholder": { "message": "İsteğe bağlı dosya adı (tek bağlantı için)" },
+  "newDlFilenameDisabledMulti": { "message": "Çoklu bağlantıda dosya adı otomatik belirlenir" },
+  "btnStartDownload": { "message": "İndir" },
+
+  "menuOpenFolder": { "message": "İndirilenler klasörünü aç" },
+  "menuToggleSelect": { "message": "Çoklu seçim" },
+  "menuExitSelect": { "message": "Çoklu seçimden çık" },
+  "menuExportUrls": { "message": "Bağlantıları dışa aktar (.txt)" },
+  "menuExportCsv": { "message": "Geçmişi dışa aktar (.csv)" },
+  "menuCleanCompleted": { "message": "Tamamlananları listeden temizle" },
+  "menuCleanMissing": { "message": "Silinmiş dosyaları listeden temizle" },
+  "menuCleanFailed": { "message": "İptal ve hatalı olanları temizle" },
+  "menuCleanAll": { "message": "Tümünü temizle" },
+  "menuSettings": { "message": "Ayarlar" },
+
+  "itemPause": { "message": "Duraklat" },
+  "itemResume": { "message": "Devam et" },
+  "itemCancel": { "message": "İptal et" },
+  "itemKeepDanger": { "message": "Tehlikeli dosyayı tut" },
+  "itemKeepShort": { "message": "Tut" },
+  "itemDiscardShort": { "message": "Sil" },
+  "itemOpenFile": { "message": "Dosyayı aç" },
+  "itemShowFolder": { "message": "Klasörde göster" },
+  "itemCopyUrl": { "message": "İndirme bağlantısını kopyala" },
+  "itemCopyDirectUrl": { "message": "Yönlendirilen bağlantıyı (CDN) kopyala" },
+  "itemCopyReferrer": { "message": "Kaynak sayfa bağlantısını kopyala" },
+  "itemOpenReferrer": { "message": "Kaynak sayfayı yeni sekmede aç" },
+  "itemCopyPath": { "message": "Dosya yolunu kopyala" },
+  "itemRetry": { "message": "Tekrar indir" },
+  "itemErase": { "message": "Listeden kaldır" },
+  "itemDeleteDisk": { "message": "Dosyayı diskten sil" },
+
+  "emptyDefault": { "message": "İndirdiğiniz dosyalar burada görünür" },
+  "emptyFiltered": { "message": "Arama veya filtreye uygun sonuç bulunamadı" },
+  "groupInProgress": { "message": "Devam edenler" },
+  "groupToday": { "message": "Bugün" },
+  "groupYesterday": { "message": "Dün" },
+  "groupOlder": { "message": "Daha eski" },
+
+  "statusScanning": { "message": "Güvenlik taraması yapılıyor…" },
+  "statusActionRequired": { "message": "Doğrulanmamış veya tehlikeli olabilecek dosya" },
+  "statusBlocked": { "message": "Güvenlik nedeniyle engellendi" },
+  "statusPaused": { "message": "Duraklatıldı" },
+  "statusVerifying": { "message": "Doğrulanıyor…" },
+  "statusDeleted": { "message": "Silindi" },
+  "statusCompleted": { "message": "Tamamlandı" },
+  "statusFailed": { "message": "Başarısız" },
+  "statusDownloading": { "message": "İndiriliyor…" },
+
+  "etaSeconds": {
+    "message": "$SECONDS$ sn kaldı",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "$MINUTES$ dk kaldı",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "$HOURS$ sa kaldı",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "$HOURS$ sa $MINUTES$ dk kaldı",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/sn",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "tarayıcı verisi" },
+  "hostData": { "message": "veri adresi" },
+  "sourceFallback": { "message": "kaynak" },
+
+  "tooltipCopyUrl": {
+    "message": "İndirme bağlantısını kopyalamak için tıkla:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Kaynak sayfa: $REFERRER$\n• Tıkla: Kaynak bağlantısını kopyala\n• Shift+Tıkla: Sayfayı aç",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Daha fazla göster ($COUNT$ öğe kaldı)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ öğe daha var — tüm geçmişi göster",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ öğe",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ öğe • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "İptal edildi" },
+  "errUserShutdown": { "message": "Kapatıldı" },
+  "errNetworkFailed": { "message": "Ağ hatası" },
+  "errNetworkTimeout": { "message": "Ağ zaman aşımı" },
+  "errNetworkDisconnected": { "message": "Bağlantı kesildi" },
+  "errNetworkServerDown": { "message": "Sunucuya ulaşılamıyor" },
+  "errServerFailed": { "message": "Sunucu hatası" },
+  "errServerNoRange": { "message": "Devam ettirilemiyor" },
+  "errServerBadContent": { "message": "Dosya bulunamadı" },
+  "errServerUnauthorized": { "message": "Yetki gerekli" },
+  "errServerForbidden": { "message": "Erişim yasaklandı" },
+  "errFileNoSpace": { "message": "Yetersiz disk alanı" },
+  "errFileAccessDenied": { "message": "Erişim reddedildi" },
+  "errFileBlocked": { "message": "Chrome tarafından engellendi" },
+  "errFileSecurityCheckFailed": { "message": "Güvenlik denetimi başarısız" },
+  "errFileVirusInfected": { "message": "Virüs algılandı" },
+
+  "dialogCancel": { "message": "İptal" },
+  "dialogDeleteTitle": { "message": "Dosya diskten silinsin mi?" },
+  "dialogDeleteBody": {
+    "message": "\"$NAME$\" bilgisayarınızdan kalıcı olarak silinecek.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Sil" },
+  "dialogCleanAllTitle": { "message": "Tüm indirme geçmişi temizlensin mi?" },
+  "dialogCleanAllBody": {
+    "message": "Tamamlanan ve başarısız tüm kayıtlar ($COUNT$ öğe) listeden kaldırılacak. Bilgisayarınızdaki dosyalar silinmez.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Tümünü temizle" },
+  "dialogCancelAllTitle": { "message": "Tüm aktif indirmeler iptal edilsin mi?" },
+  "dialogCancelAllBody": {
+    "message": "Devam eden $COUNT$ indirme iptal edilecek.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "İptal et" },
+
+  "settingsTitle": { "message": "İndirme ayarları" },
+  "settingHideNativeTitle": { "message": "Chrome'un varsayılan indirme balonunu gizle" },
+  "settingHideNativeDesc": { "message": "Yalnızca bu indirme penceresi kullanılır" },
+  "settingOpenPopupOnCompleteTitle": { "message": "İndirme bitince pencereyi otomatik aç" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Chrome penceresi aktifken indirme tamamlanınca balonu açar" },
+  "settingShowBadgeTitle": { "message": "Araç çubuğu simgesinde ilerleme yüzdesini göster" },
+  "settingShowBadgeDesc": { "message": "Aktif indirmelerde simge üzerinde yüzde görünür" },
+  "settingNotifyCompleteTitle": { "message": "İndirme tamamlandığında bildirim göster" },
+  "settingNotifyCompleteDesc": { "message": "Masaüstü bildirimi gönderir" },
+  "settingNotifyErrorTitle": { "message": "Hata ve güvenlik uyarısında bildirim göster" },
+  "settingNotifyErrorDesc": { "message": "İndirme kesildiğinde veya onay gerektiğinde uyarır" },
+  "settingRedirectDownloadsTitle": { "message": "Ctrl+J (chrome://downloads) sayfasını yönlendir" },
+  "settingRedirectDownloadsDesc": { "message": "İsteğe bağlı sekme izniyle eski indirme sayfası yerine burayı açar" },
+  "settingThemeTitle": { "message": "Görünüm" },
+  "settingThemeDesc": { "message": "Chrome temasıyla otomatik eşleşir" },
+  "themeSystem": { "message": "Cihaz / Chrome varsayılanı" },
+  "themeDark": { "message": "Koyu" },
+  "themeLight": { "message": "Açık" },
+  "settingShortcutsTitle": { "message": "Klavye kısayolları" },
+  "settingShortcutsDesc": { "message": "Balon: Alt+J • Tam sayfa: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Kısayollar" },
+
+  "toastNoLink": { "message": "Kopyalanacak bağlantı yok" },
+  "toastUrlCopied": { "message": "İndirme bağlantısı kopyalandı" },
+  "toastDirectUrlCopied": { "message": "Yönlendirilen bağlantı kopyalandı" },
+  "toastUrlsCopiedCount": {
+    "message": "$COUNT$ bağlantı panoya kopyalandı",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Kaynak sayfa bağlantısı kopyalandı" },
+  "toastPathCopied": { "message": "Dosya yolu kopyalandı" },
+  "toastTempLinkRetry": { "message": "Geçici bağlantı tekrar indirilemez" },
+  "toastDownloadRestarted": { "message": "İndirme yeniden başlatıldı" },
+  "toastDownloadFailed": { "message": "İndirme başlatılamadı" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$ indirme başlatıldı",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$ başlatıldı, $FAILED$ başarısız",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "Dosya adı geçersiz karakter içeriyor" },
+  "toastInvalidUrl": { "message": "Geçersiz bağlantı adresi" },
+  "toastFileDeleteFailed": { "message": "Dosya silinemedi (kullanımda olabilir)" },
+  "toastFileDeleted": { "message": "Dosya diskten silindi" },
+  "toastOpenFileFailed": { "message": "Dosya açılamadı (taşınmış veya silinmiş olabilir)" },
+  "toastEraseFailed": { "message": "Aktif indirme listeden kaldırılamaz" },
+  "toastCleanedCount": {
+    "message": "$COUNT$ öğe listeden temizlendi",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Temizlenecek öğe yok" },
+  "toastExported": {
+    "message": "$COUNT$ öğe dışa aktarıldı",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Dışa aktarılacak öğe yok" },
+  "toastPausedAll": { "message": "Aktif indirmeler duraklatıldı" },
+  "toastResumedAll": { "message": "Duraklatılan indirmeler devam ettirildi" },
+  "toastCanceledAll": { "message": "Aktif indirmeler iptal edildi" },
+  "toastTabsPermissionDenied": { "message": "Yönlendirme için sekme izni verilmedi" },
+  "toastSelectItemLabel": { "message": "Öğeyi seç" }
+}

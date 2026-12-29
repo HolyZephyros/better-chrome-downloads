@@ -1,10 +1,11 @@
 {
   "manifest_version": 3,
-  "name": "İndirilenler",
-  "short_name": "İndirilenler",
-  "version": "1.2.0",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
+  "version": "1.3.0",
   "homepage_url": "https://github.com/HolyZephyros/better-chrome-downloads",
-  "description": "Chrome Material 3 arayüzüyle birebir uyumlu gelişmiş indirme yöneticisi: tek tıkla bağlantı kopyalama ve tam kontrol.",
+  "description": "__MSG_extDescription__",
   "minimum_chrome_version": "109",
   "permissions": [
     "downloads",
@@ -14,13 +15,17 @@
     "alarms",
     "contextMenus",
     "notifications",
-    "clipboardWrite"
+    "clipboardWrite",
+    "offscreen"
+  ],
+  "optional_permissions": [
+    "tabs"
   ],
   "background": {
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "İndirilenler (Alt+J)",
+    "default_title": "__MSG_actionDefaultTitle__",
     "default_popup": "manager.html?mode=popup",
     "default_icon": {
       "16": "icons/toolbar_dark16.png",
@@ -40,13 +45,13 @@
       "suggested_key": {
         "default": "Alt+J"
       },
-      "description": "Son indirmeler penceresini aç"
+      "description": "__MSG_cmdOpenPopup__"
     },
     "open-full-manager": {
       "suggested_key": {
         "default": "Alt+Shift+J"
       },
-      "description": "Tüm indirme geçmişini sekmede aç"
+      "description": "__MSG_cmdOpenFullManager__"
     }
   }
 }

@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "Descargas" },
+  "extShortName": { "message": "Descargas" },
+  "extDescription": { "message": "Gestor de descargas con diseño Chrome Material 3, copia de enlaces en 1 clic, filtros inteligentes y control total." },
+  "actionDefaultTitle": { "message": "Descargas (Alt+J)" },
+  "cmdOpenPopup": { "message": "Abrir ventana emergente de descargas recientes" },
+  "cmdOpenFullManager": { "message": "Abrir el historial completo de descargas en una pestaña" },
+
+  "ctxDownloadLink": { "message": "Descargar enlace" },
+  "ctxOpenFullManager": { "message": "Mostrar todo el historial de descargas" },
+  "ctxOpenDefaultFolder": { "message": "Abrir carpeta de descargas" },
+
+  "notifCompleteTitle": { "message": "Descarga completada" },
+  "notifFailedTitle": { "message": "Error en la descarga" },
+  "notifDangerTitle": { "message": "Advertencia de seguridad" },
+  "notifDangerBody": {
+    "message": "$NAME$ — Acción requerida",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "Archivo descargado" },
+
+  "popupTitle": { "message": "Descargas recientes" },
+  "tabTitle": { "message": "Descargas" },
+  "btnSearchFilterTitle": { "message": "Buscar y filtrar" },
+  "btnNewDownloadTitle": { "message": "Iniciar nueva descarga desde URL" },
+  "btnNewDownload": { "message": "Nueva descarga" },
+  "btnMoreActionsTitle": { "message": "Más acciones" },
+  "btnCloseTitle": { "message": "Cerrar" },
+  "btnOpenFolderTitle": { "message": "Abrir carpeta de descargas" },
+  "btnClearSearchTitle": { "message": "Borrar búsqueda" },
+  "searchPlaceholder": { "message": "Buscar descargas" },
+  "btnShowAllHistory": { "message": "Mostrar todo el historial de descargas" },
+  "btnSelectModeTitle": { "message": "Selección múltiple" },
+
+  "activeCountSingle": { "message": "1 descarga en curso" },
+  "activeCountMulti": {
+    "message": "$COUNT$ descargas en curso",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "Pausar todo" },
+  "btnResumeAll": { "message": "Reanudar todo" },
+  "btnCancelAll": { "message": "Cancelar todo" },
+
+  "catAll": { "message": "Todo" },
+  "catActive": { "message": "Activas" },
+  "catFailed": { "message": "Fallidas" },
+  "catMissing": { "message": "Eliminadas" },
+  "catArchive": { "message": "Archivos" },
+  "catApp": { "message": "Apps" },
+  "catMedia": { "message": "Multimedia" },
+  "catImage": { "message": "Imágenes" },
+  "catDoc": { "message": "Documentos" },
+  "catOther": { "message": "Otros" },
+
+  "sortLabel": { "message": "Ordenar" },
+  "sortDateDesc": { "message": "Más recientes" },
+  "sortDateAsc": { "message": "Más antiguas" },
+  "sortSizeDesc": { "message": "Más grandes" },
+  "sortSizeAsc": { "message": "Más pequeñas" },
+  "sortNameAsc": { "message": "Nombre (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$ seleccionados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "Seleccionar todo" },
+  "btnClearSelection": { "message": "Limpiar" },
+  "btnCopySelectedLinks": { "message": "Copiar enlaces" },
+  "btnRemoveSelected": { "message": "Quitar de la lista" },
+  "btnExportSelected": { "message": "Exportar" },
+
+  "newDlHeading": { "message": "Descargar desde URL" },
+  "newDlUrlsPlaceholder": { "message": "https://ejemplo.com/archivo.zip (una URL por línea)" },
+  "newDlFilenamePlaceholder": { "message": "Nombre opcional (solo para una URL)" },
+  "newDlFilenameDisabledMulti": { "message": "El nombre es automático para varias URLs" },
+  "btnStartDownload": { "message": "Descargar" },
+
+  "menuOpenFolder": { "message": "Abrir carpeta de descargas" },
+  "menuToggleSelect": { "message": "Selección múltiple" },
+  "menuExitSelect": { "message": "Salir de selección múltiple" },
+  "menuExportUrls": { "message": "Exportar enlaces (.txt)" },
+  "menuExportCsv": { "message": "Exportar historial (.csv)" },
+  "menuCleanCompleted": { "message": "Limpiar completadas de la lista" },
+  "menuCleanMissing": { "message": "Limpiar archivos eliminados" },
+  "menuCleanFailed": { "message": "Limpiar canceladas y fallidas" },
+  "menuCleanAll": { "message": "Borrar todo" },
+  "menuSettings": { "message": "Configuración" },
+
+  "itemPause": { "message": "Pausar" },
+  "itemResume": { "message": "Reanudar" },
+  "itemCancel": { "message": "Cancelar" },
+  "itemKeepDanger": { "message": "Conservar archivo peligroso" },
+  "itemKeepShort": { "message": "Conservar" },
+  "itemDiscardShort": { "message": "Descartar" },
+  "itemOpenFile": { "message": "Abrir archivo" },
+  "itemShowFolder": { "message": "Mostrar en carpeta" },
+  "itemCopyUrl": { "message": "Copiar enlace de descarga" },
+  "itemCopyDirectUrl": { "message": "Copiar enlace redirigido (CDN)" },
+  "itemCopyReferrer": { "message": "Copiar enlace de la página de origen" },
+  "itemOpenReferrer": { "message": "Abrir página de origen en nueva pestaña" },
+  "itemCopyPath": { "message": "Copiar ruta del archivo" },
+  "itemRetry": { "message": "Volver a descargar" },
+  "itemErase": { "message": "Quitar de la lista" },
+  "itemDeleteDisk": { "message": "Eliminar archivo del disco" },
+
+  "emptyDefault": { "message": "Los archivos que descargues aparecerán aquí" },
+  "emptyFiltered": { "message": "No hay descargas que coincidan con tu filtro" },
+  "groupInProgress": { "message": "En curso" },
+  "groupToday": { "message": "Hoy" },
+  "groupYesterday": { "message": "Ayer" },
+  "groupOlder": { "message": "Anteriores" },
+
+  "statusScanning": { "message": "Comprobando seguridad…" },
+  "statusActionRequired": { "message": "Archivo no verificado o potencialmente peligroso" },
+  "statusBlocked": { "message": "Bloqueado por seguridad" },
+  "statusPaused": { "message": "En pausa" },
+  "statusVerifying": { "message": "Verificando…" },
+  "statusDeleted": { "message": "Eliminado" },
+  "statusCompleted": { "message": "Completado" },
+  "statusFailed": { "message": "Error" },
+  "statusDownloading": { "message": "Descargando…" },
+
+  "etaSeconds": {
+    "message": "Quedan $SECONDS$ s",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "Quedan $MINUTES$ min",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "Quedan $HOURS$ h",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "Quedan $HOURS$ h $MINUTES$ min",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/s",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "datos del navegador" },
+  "hostData": { "message": "URI de datos" },
+  "sourceFallback": { "message": "origen" },
+
+  "tooltipCopyUrl": {
+    "message": "Haz clic para copiar el enlace de descarga:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "Página de origen: $REFERRER$\n• Clic: Copiar enlace\n• Shift+Clic: Abrir página",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "Mostrar más ($COUNT$ restantes)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ elementos más — ver historial completo",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ elementos",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ elementos • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "Cancelada" },
+  "errUserShutdown": { "message": "Interrumpida al cerrar" },
+  "errNetworkFailed": { "message": "Error de red" },
+  "errNetworkTimeout": { "message": "Tiempo de espera agotado" },
+  "errNetworkDisconnected": { "message": "Sin conexión" },
+  "errNetworkServerDown": { "message": "Servidor no disponible" },
+  "errServerFailed": { "message": "Error del servidor" },
+  "errServerNoRange": { "message": "No se puede reanudar" },
+  "errServerBadContent": { "message": "Archivo no encontrado" },
+  "errServerUnauthorized": { "message": "Autorización requerida" },
+  "errServerForbidden": { "message": "Acceso prohibido" },
+  "errFileNoSpace": { "message": "Espacio insuficiente en disco" },
+  "errFileAccessDenied": { "message": "Acceso denegado" },
+  "errFileBlocked": { "message": "Bloqueado por Chrome" },
+  "errFileSecurityCheckFailed": { "message": "Error en la comprobación de seguridad" },
+  "errFileVirusInfected": { "message": "Virus detectado" },
+
+  "dialogCancel": { "message": "Cancelar" },
+  "dialogDeleteTitle": { "message": "¿Eliminar archivo del disco?" },
+  "dialogDeleteBody": {
+    "message": "\"$NAME$\" se eliminará permanentemente de tu equipo.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "Eliminar" },
+  "dialogCleanAllTitle": { "message": "¿Borrar todo el historial de descargas?" },
+  "dialogCleanAllBody": {
+    "message": "Se quitarán de la lista todos los registros completados y fallidos ($COUNT$). Los archivos de tu equipo no se eliminarán.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "Borrar todo" },
+  "dialogCancelAllTitle": { "message": "¿Cancelar todas las descargas activas?" },
+  "dialogCancelAllBody": {
+    "message": "Se cancelarán $COUNT$ descargas en curso.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "Cancelar todo" },
+
+  "settingsTitle": { "message": "Configuración de descargas" },
+  "settingHideNativeTitle": { "message": "Ocultar la burbuja de descargas nativa de Chrome" },
+  "settingHideNativeDesc": { "message": "Usar solo este gestor de descargas" },
+  "settingOpenPopupOnCompleteTitle": { "message": "Abrir la ventana automáticamente al terminar" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Abre la burbuja automáticamente cuando Chrome está activo" },
+  "settingShowBadgeTitle": { "message": "Mostrar porcentaje de progreso en el icono" },
+  "settingShowBadgeDesc": { "message": "Muestra el porcentaje en vivo durante las descargas" },
+  "settingNotifyCompleteTitle": { "message": "Notificar cuando termine una descarga" },
+  "settingNotifyCompleteDesc": { "message": "Envía una notificación de escritorio" },
+  "settingNotifyErrorTitle": { "message": "Notificar ante errores o alertas de seguridad" },
+  "settingNotifyErrorDesc": { "message": "Avisa cuando falla una descarga o requiere revisión" },
+  "settingRedirectDownloadsTitle": { "message": "Redirigir Ctrl+J (chrome://downloads) aquí" },
+  "settingRedirectDownloadsDesc": { "message": "Usa el permiso opcional de pestañas para reemplazar la página nativa" },
+  "settingThemeTitle": { "message": "Apariencia" },
+  "settingThemeDesc": { "message": "Coincide automáticamente con el tema de Chrome" },
+  "themeSystem": { "message": "Predeterminado del sistema / Chrome" },
+  "themeDark": { "message": "Oscuro" },
+  "themeLight": { "message": "Claro" },
+  "settingShortcutsTitle": { "message": "Atajos de teclado" },
+  "settingShortcutsDesc": { "message": "Ventana: Alt+J • Pestaña completa: Alt+Shift+J" },
+  "btnShortcuts": { "message": "Atajos" },
+
+  "toastNoLink": { "message": "No hay ningún enlace para copiar" },
+  "toastUrlCopied": { "message": "Enlace de descarga copiado" },
+  "toastDirectUrlCopied": { "message": "Enlace redirigido copiado" },
+  "toastUrlsCopiedCount": {
+    "message": "$COUNT$ enlaces copiados al portapapeles",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "Enlace de la página de origen copiado" },
+  "toastPathCopied": { "message": "Ruta del archivo copiada" },
+  "toastTempLinkRetry": { "message": "No se puede reintentar un enlace temporal" },
+  "toastDownloadRestarted": { "message": "Descarga reiniciada" },
+  "toastDownloadFailed": { "message": "No se pudo iniciar la descarga" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$ descarga(s) iniciada(s)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$ iniciadas, $FAILED$ fallidas",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "El nombre del archivo contiene caracteres no válidos" },
+  "toastInvalidUrl": { "message": "URL no válida" },
+  "toastFileDeleteFailed": { "message": "No se pudo eliminar el archivo (puede estar en uso)" },
+  "toastFileDeleted": { "message": "Archivo eliminado del disco" },
+  "toastOpenFileFailed": { "message": "No se pudo abrir el archivo (movido o eliminado)" },
+  "toastEraseFailed": { "message": "No se puede quitar una descarga activa" },
+  "toastCleanedCount": {
+    "message": "$COUNT$ elemento(s) eliminado(s) de la lista",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "Nada que limpiar" },
+  "toastExported": {
+    "message": "$COUNT$ elemento(s) exportado(s)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "Nada que exportar" },
+  "toastPausedAll": { "message": "Descargas activas en pausa" },
+  "toastResumedAll": { "message": "Descargas pausadas reanudadas" },
+  "toastCanceledAll": { "message": "Descargas activas canceladas" },
+  "toastTabsPermissionDenied": { "message": "No se concedió el permiso de pestañas" },
+  "toastSelectItemLabel": { "message": "Seleccionar elemento" }
+}

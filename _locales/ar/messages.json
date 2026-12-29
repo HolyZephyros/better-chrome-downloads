@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "التنزيلات" },
+  "extShortName": { "message": "التنزيلات" },
+  "extDescription": { "message": "مدير تنزيلات بتصميم Chrome Material 3 الأصلي مع نسخ الرابط بنقرة واحدة وفلاتر ذكية وتحكم كامل." },
+  "actionDefaultTitle": { "message": "التنزيلات (Alt+J)" },
+  "cmdOpenPopup": { "message": "فتح نافذة التنزيلات الأخيرة" },
+  "cmdOpenFullManager": { "message": "فتح سجل التنزيلات الكامل في علامة تبويب" },
+
+  "ctxDownloadLink": { "message": "تنزيل الرابط" },
+  "ctxOpenFullManager": { "message": "عرض سجل التنزيلات الكامل" },
+  "ctxOpenDefaultFolder": { "message": "فتح مجلد التنزيلات" },
+
+  "notifCompleteTitle": { "message": "اكتمل التنزيل" },
+  "notifFailedTitle": { "message": "فشل التنزيل" },
+  "notifDangerTitle": { "message": "تحذير أمني" },
+  "notifDangerBody": {
+    "message": "$NAME$ — يتطلب إجراءً",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "ملف تم تنزيله" },
+
+  "popupTitle": { "message": "التنزيلات الأخيرة" },
+  "tabTitle": { "message": "التنزيلات" },
+  "btnSearchFilterTitle": { "message": "بحث وتصفية" },
+  "btnNewDownloadTitle": { "message": "بدء تنزيل جديد من رابط" },
+  "btnNewDownload": { "message": "تنزيل جديد" },
+  "btnMoreActionsTitle": { "message": "المزيد من الإجراءات" },
+  "btnCloseTitle": { "message": "إغلاق" },
+  "btnOpenFolderTitle": { "message": "فتح مجلد التنزيلات" },
+  "btnClearSearchTitle": { "message": "مسح البحث" },
+  "searchPlaceholder": { "message": "البحث في التنزيلات" },
+  "btnShowAllHistory": { "message": "عرض سجل التنزيلات الكامل" },
+  "btnSelectModeTitle": { "message": "تحديد متعدد" },
+
+  "activeCountSingle": { "message": "جاري تنزيل ملف واحد" },
+  "activeCountMulti": {
+    "message": "جاري تنزيل $COUNT$ ملفات",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "إيقاف الكل مؤقتاً" },
+  "btnResumeAll": { "message": "استئناف الكل" },
+  "btnCancelAll": { "message": "إلغاء الكل" },
+
+  "catAll": { "message": "الكل" },
+  "catActive": { "message": "النشطة" },
+  "catFailed": { "message": "الفاشلة" },
+  "catMissing": { "message": "المحذوفة" },
+  "catArchive": { "message": "أرشيف" },
+  "catApp": { "message": "تطبيقات" },
+  "catMedia": { "message": "وسائط" },
+  "catImage": { "message": "صور" },
+  "catDoc": { "message": "مستندات" },
+  "catOther": { "message": "أخرى" },
+
+  "sortLabel": { "message": "ترتيب" },
+  "sortDateDesc": { "message": "الأحدث" },
+  "sortDateAsc": { "message": "الأقدم" },
+  "sortSizeDesc": { "message": "الأكبر حجماً" },
+  "sortSizeAsc": { "message": "الأصغر حجماً" },
+  "sortNameAsc": { "message": "الاسم (A–Z)" },
+
+  "selectedCount": {
+    "message": "تم تحديد $COUNT$",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "تحديد الكل" },
+  "btnClearSelection": { "message": "إلغاء التحديد" },
+  "btnCopySelectedLinks": { "message": "نسخ الروابط" },
+  "btnRemoveSelected": { "message": "إزالة من القائمة" },
+  "btnExportSelected": { "message": "تصدير" },
+
+  "newDlHeading": { "message": "تنزيل من رابط" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip (رابط واحد في كل سطر)" },
+  "newDlFilenamePlaceholder": { "message": "اسم ملف اختياري (لرابط واحد فقط)" },
+  "newDlFilenameDisabledMulti": { "message": "يتم اختيار الاسم تلقائياً للروابط المتعددة" },
+  "btnStartDownload": { "message": "تنزيل" },
+
+  "menuOpenFolder": { "message": "فتح مجلد التنزيلات" },
+  "menuToggleSelect": { "message": "تحديد متعدد" },
+  "menuExitSelect": { "message": "إنهاء التحديد المتعدد" },
+  "menuExportUrls": { "message": "تصدير الروابط (.txt)" },
+  "menuExportCsv": { "message": "تصدير السجل (.csv)" },
+  "menuCleanCompleted": { "message": "مسح التنزيلات المكتملة" },
+  "menuCleanMissing": { "message": "مسح الملفات المحذوفة" },
+  "menuCleanFailed": { "message": "مسح الملغاة والفاشلة" },
+  "menuCleanAll": { "message": "مسح الكل" },
+  "menuSettings": { "message": "الإعدادات" },
+
+  "itemPause": { "message": "إيقاف مؤقت" },
+  "itemResume": { "message": "استئناف" },
+  "itemCancel": { "message": "إلغاء" },
+  "itemKeepDanger": { "message": "الاحتفاظ بالملف الخطير" },
+  "itemKeepShort": { "message": "احتفاظ" },
+  "itemDiscardShort": { "message": "تجاهل" },
+  "itemOpenFile": { "message": "فتح الملف" },
+  "itemShowFolder": { "message": "عرض في المجلد" },
+  "itemCopyUrl": { "message": "نسخ رابط التنزيل" },
+  "itemCopyDirectUrl": { "message": "نسخ الرابط المباشر (CDN)" },
+  "itemCopyReferrer": { "message": "نسخ رابط الصفحة المصدر" },
+  "itemOpenReferrer": { "message": "فتح الصفحة المصدر في تبويب جديد" },
+  "itemCopyPath": { "message": "نسخ مسار الملف" },
+  "itemRetry": { "message": "إعادة التنزيل" },
+  "itemErase": { "message": "إزالة من القائمة" },
+  "itemDeleteDisk": { "message": "حذف الملف من الجهاز" },
+
+  "emptyDefault": { "message": "ستظهر الملفات التي تنزّلها هنا" },
+  "emptyFiltered": { "message": "لا توجد تنزيلات مطابقة للبحث أو التصفية" },
+  "groupInProgress": { "message": "قيد التنزيل" },
+  "groupToday": { "message": "اليوم" },
+  "groupYesterday": { "message": "أمس" },
+  "groupOlder": { "message": "أقدم" },
+
+  "statusScanning": { "message": "جاري الفحص الأمني…" },
+  "statusActionRequired": { "message": "ملف غير موثّق أو قد يكون خطيراً" },
+  "statusBlocked": { "message": "تم الحظر لأسباب أمنية" },
+  "statusPaused": { "message": "متوقف مؤقتاً" },
+  "statusVerifying": { "message": "جاري التحقق…" },
+  "statusDeleted": { "message": "محذوف" },
+  "statusCompleted": { "message": "مكتمل" },
+  "statusFailed": { "message": "فشل" },
+  "statusDownloading": { "message": "جاري التنزيل…" },
+
+  "etaSeconds": {
+    "message": "متبقي $SECONDS$ ث",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "متبقي $MINUTES$ د",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "متبقي $HOURS$ س",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "متبقي $HOURS$ س $MINUTES$ د",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/ث",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "بيانات المتصفح" },
+  "hostData": { "message": "رابط بيانات" },
+  "sourceFallback": { "message": "المصدر" },
+
+  "tooltipCopyUrl": {
+    "message": "انقر لنسخ رابط التنزيل:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "الصفحة المصدر: $REFERRER$\n• نقر: نسخ الرابط\n• Shift+نقر: فتح الصفحة",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "عرض المزيد ($COUNT$ متبقٍ)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$ عناصر أخرى — عرض السجل الكامل",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ عنصر",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ عنصر • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "تم الإلغاء" },
+  "errUserShutdown": { "message": "توقف عند الإغلاق" },
+  "errNetworkFailed": { "message": "خطأ في الشبكة" },
+  "errNetworkTimeout": { "message": "انتهت مهلة الشبكة" },
+  "errNetworkDisconnected": { "message": "انقطع الاتصال" },
+  "errNetworkServerDown": { "message": "تعذر الوصول للخادم" },
+  "errServerFailed": { "message": "خطأ في الخادم" },
+  "errServerNoRange": { "message": "لا يمكن الاستئناف" },
+  "errServerBadContent": { "message": "الملف غير موجود" },
+  "errServerUnauthorized": { "message": "مطلوب تصريح" },
+  "errServerForbidden": { "message": "الوصول محظور" },
+  "errFileNoSpace": { "message": "مساحة القرص غير كافية" },
+  "errFileAccessDenied": { "message": "تم رفض الوصول" },
+  "errFileBlocked": { "message": "تم الحظر بواسطة Chrome" },
+  "errFileSecurityCheckFailed": { "message": "فشل الفحص الأمني" },
+  "errFileVirusInfected": { "message": "تم اكتشاف فيروس" },
+
+  "dialogCancel": { "message": "إلغاء" },
+  "dialogDeleteTitle": { "message": "حذف الملف من الجهاز؟" },
+  "dialogDeleteBody": {
+    "message": "سيتم حذف \"$NAME$\" نهائياً من جهازك.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "حذف" },
+  "dialogCleanAllTitle": { "message": "مسح سجل التنزيلات بالكامل؟" },
+  "dialogCleanAllBody": {
+    "message": "ستتم إزالة جميع السجلات المكتملة والفاشلة ($COUNT$) من القائمة. لن يتم حذف الملفات من جهازك.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "مسح الكل" },
+  "dialogCancelAllTitle": { "message": "إلغاء جميع التنزيلات النشطة؟" },
+  "dialogCancelAllBody": {
+    "message": "سيتم إلغاء $COUNT$ تنزيلات جارية.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "إلغاء الكل" },
+
+  "settingsTitle": { "message": "إعدادات التنزيلات" },
+  "settingHideNativeTitle": { "message": "إخفاء فقاعة التنزيلات الافتراضية في Chrome" },
+  "settingHideNativeDesc": { "message": "استخدام مدير التنزيلات هذا فقط" },
+  "settingOpenPopupOnCompleteTitle": { "message": "فتح النافذة تلقائياً عند اكتمال التنزيل" },
+  "settingOpenPopupOnCompleteDesc": { "message": "تفتح الفقاعة تلقائياً عندما تكون نافذة Chrome نشطة" },
+  "settingShowBadgeTitle": { "message": "عرض نسبة التقدم على أيقونة شريط الأدوات" },
+  "settingShowBadgeDesc": { "message": "يعرض النسبة المئوية مباشرة أثناء التنزيل" },
+  "settingNotifyCompleteTitle": { "message": "إشعار عند اكتمال التنزيل" },
+  "settingNotifyCompleteDesc": { "message": "يرسل إشعاراً على سطح المكتب" },
+  "settingNotifyErrorTitle": { "message": "إشعار عند الأخطاء أو التحذيرات الأمنية" },
+  "settingNotifyErrorDesc": { "message": "ينبّه عند فشل التنزيل أو الحاجة للمراجعة" },
+  "settingRedirectDownloadsTitle": { "message": "إعادة توجيه Ctrl+J (chrome://downloads) إلى هنا" },
+  "settingRedirectDownloadsDesc": { "message": "يستخدم إذن التبويبات الاختياري لاستبدال الصفحة الافتراضية" },
+  "settingThemeTitle": { "message": "المظهر" },
+  "settingThemeDesc": { "message": "يتطابق تلقائياً مع مظهر Chrome" },
+  "themeSystem": { "message": "افتراضي الجهاز / Chrome" },
+  "themeDark": { "message": "داكن" },
+  "themeLight": { "message": "فاتح" },
+  "settingShortcutsTitle": { "message": "اختصارات لوحة المفاتيح" },
+  "settingShortcutsDesc": { "message": "النافذة: Alt+J • التبويب الكامل: Alt+Shift+J" },
+  "btnShortcuts": { "message": "الاختصارات" },
+
+  "toastNoLink": { "message": "لا يوجد رابط لنسخه" },
+  "toastUrlCopied": { "message": "تم نسخ رابط التنزيل" },
+  "toastDirectUrlCopied": { "message": "تم نسخ الرابط المباشر" },
+  "toastUrlsCopiedCount": {
+    "message": "تم نسخ $COUNT$ روابط إلى الحافظة",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "تم نسخ رابط الصفحة المصدر" },
+  "toastPathCopied": { "message": "تم نسخ مسار الملف" },
+  "toastTempLinkRetry": { "message": "لا يمكن إعادة تنزيل رابط مؤقت" },
+  "toastDownloadRestarted": { "message": "تمت إعادة بدء التنزيل" },
+  "toastDownloadFailed": { "message": "تعذر بدء التنزيل" },
+  "toastDownloadsStarted": {
+    "message": "بدأ تنزيل $COUNT$ ملفات",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "بدأ $STARTED$، فشل $FAILED$",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "يحتوي اسم الملف على أحرف غير صالحة" },
+  "toastInvalidUrl": { "message": "رابط غير صالح" },
+  "toastFileDeleteFailed": { "message": "تعذر حذف الملف (قد يكون قيد الاستخدام)" },
+  "toastFileDeleted": { "message": "تم حذف الملف من الجهاز" },
+  "toastOpenFileFailed": { "message": "تعذر فتح الملف (ربما نُقل أو حُذف)" },
+  "toastEraseFailed": { "message": "لا يمكن إزالة تنزيل نشط من القائمة" },
+  "toastCleanedCount": {
+    "message": "تمت إزالة $COUNT$ عنصر من القائمة",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "لا يوجد ما يمكن مسحه" },
+  "toastExported": {
+    "message": "تم تصدير $COUNT$ عنصر",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "لا يوجد ما يمكن تصديره" },
+  "toastPausedAll": { "message": "تم إيقاف التنزيلات النشطة مؤقتاً" },
+  "toastResumedAll": { "message": "تم استئناف التنزيلات المتوقفة" },
+  "toastCanceledAll": { "message": "تم إلغاء التنزيلات النشطة" },
+  "toastTabsPermissionDenied": { "message": "لم يتم منح إذن التبويبات" },
+  "toastSelectItemLabel": { "message": "تحديد العنصر" }
+}

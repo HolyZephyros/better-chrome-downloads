@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "다운로드" },
+  "extShortName": { "message": "다운로드" },
+  "extDescription": { "message": "Chrome Material 3 디자인의 고급 다운로드 관리자: 원클릭 링크 복사, 스마트 필터, 완벽한 제어." },
+  "actionDefaultTitle": { "message": "다운로드 (Alt+J)" },
+  "cmdOpenPopup": { "message": "최근 다운로드 팝업 열기" },
+  "cmdOpenFullManager": { "message": "새 탭에서 전체 다운로드 기록 열기" },
+
+  "ctxDownloadLink": { "message": "링크 다운로드" },
+  "ctxOpenFullManager": { "message": "전체 다운로드 기록 보기" },
+  "ctxOpenDefaultFolder": { "message": "다운로드 폴더 열기" },
+
+  "notifCompleteTitle": { "message": "다운로드 완료" },
+  "notifFailedTitle": { "message": "다운로드 실패" },
+  "notifDangerTitle": { "message": "보안 경고" },
+  "notifDangerBody": {
+    "message": "$NAME$ — 확인 필요",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "다운로드한 파일" },
+
+  "popupTitle": { "message": "최근 다운로드" },
+  "tabTitle": { "message": "다운로드" },
+  "btnSearchFilterTitle": { "message": "검색 및 필터" },
+  "btnNewDownloadTitle": { "message": "URL로 새 다운로드 시작" },
+  "btnNewDownload": { "message": "새 다운로드" },
+  "btnMoreActionsTitle": { "message": "더보기" },
+  "btnCloseTitle": { "message": "닫기" },
+  "btnOpenFolderTitle": { "message": "다운로드 폴더 열기" },
+  "btnClearSearchTitle": { "message": "검색어 지우기" },
+  "searchPlaceholder": { "message": "다운로드 검색" },
+  "btnShowAllHistory": { "message": "전체 다운로드 기록 보기" },
+  "btnSelectModeTitle": { "message": "다중 선택" },
+
+  "activeCountSingle": { "message": "1개 다운로드 진행 중" },
+  "activeCountMulti": {
+    "message": "$COUNT$개 다운로드 진행 중",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "모두 일시중지" },
+  "btnResumeAll": { "message": "모두 재개" },
+  "btnCancelAll": { "message": "모두 취소" },
+
+  "catAll": { "message": "전체" },
+  "catActive": { "message": "진행 중" },
+  "catFailed": { "message": "실패" },
+  "catMissing": { "message": "삭제됨" },
+  "catArchive": { "message": "압축" },
+  "catApp": { "message": "앱" },
+  "catMedia": { "message": "미디어" },
+  "catImage": { "message": "이미지" },
+  "catDoc": { "message": "문서" },
+  "catOther": { "message": "기타" },
+
+  "sortLabel": { "message": "정렬" },
+  "sortDateDesc": { "message": "최신순" },
+  "sortDateAsc": { "message": "오래된순" },
+  "sortSizeDesc": { "message": "큰 파일순" },
+  "sortSizeAsc": { "message": "작은 파일순" },
+  "sortNameAsc": { "message": "이름순 (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$개 선택됨",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "모두 선택" },
+  "btnClearSelection": { "message": "선택 해제" },
+  "btnCopySelectedLinks": { "message": "링크 복사" },
+  "btnRemoveSelected": { "message": "목록에서 제거" },
+  "btnExportSelected": { "message": "내보내기" },
+
+  "newDlHeading": { "message": "URL로 다운로드" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip (한 줄에 URL 하나)" },
+  "newDlFilenamePlaceholder": { "message": "파일 이름(선택, 단일 URL만)" },
+  "newDlFilenameDisabledMulti": { "message": "여러 URL은 파일 이름이 자동 지정됩니다" },
+  "btnStartDownload": { "message": "다운로드" },
+
+  "menuOpenFolder": { "message": "다운로드 폴더 열기" },
+  "menuToggleSelect": { "message": "다중 선택" },
+  "menuExitSelect": { "message": "다중 선택 종료" },
+  "menuExportUrls": { "message": "링크 내보내기 (.txt)" },
+  "menuExportCsv": { "message": "기록 내보내기 (.csv)" },
+  "menuCleanCompleted": { "message": "완료된 항목 목록에서 지우기" },
+  "menuCleanMissing": { "message": "삭제된 파일 지우기" },
+  "menuCleanFailed": { "message": "취소 및 실패 항목 지우기" },
+  "menuCleanAll": { "message": "모두 지우기" },
+  "menuSettings": { "message": "설정" },
+
+  "itemPause": { "message": "일시중지" },
+  "itemResume": { "message": "재개" },
+  "itemCancel": { "message": "취소" },
+  "itemKeepDanger": { "message": "위험한 파일 보관" },
+  "itemKeepShort": { "message": "보관" },
+  "itemDiscardShort": { "message": "삭제" },
+  "itemOpenFile": { "message": "파일 열기" },
+  "itemShowFolder": { "message": "폴더에서 보기" },
+  "itemCopyUrl": { "message": "다운로드 링크 복사" },
+  "itemCopyDirectUrl": { "message": "리디렉션 링크(CDN) 복사" },
+  "itemCopyReferrer": { "message": "출처 페이지 링크 복사" },
+  "itemOpenReferrer": { "message": "새 탭에서 출처 페이지 열기" },
+  "itemCopyPath": { "message": "파일 경로 복사" },
+  "itemRetry": { "message": "다시 다운로드" },
+  "itemErase": { "message": "목록에서 제거" },
+  "itemDeleteDisk": { "message": "디스크에서 파일 삭제" },
+
+  "emptyDefault": { "message": "다운로드한 파일이 여기에 표시됩니다" },
+  "emptyFiltered": { "message": "조건에 맞는 다운로드가 없습니다" },
+  "groupInProgress": { "message": "진행 중" },
+  "groupToday": { "message": "오늘" },
+  "groupYesterday": { "message": "어제" },
+  "groupOlder": { "message": "이전" },
+
+  "statusScanning": { "message": "보안 검사 중…" },
+  "statusActionRequired": { "message": "확인되지 않았거나 위험할 수 있는 파일" },
+  "statusBlocked": { "message": "보안상의 이유로 차단됨" },
+  "statusPaused": { "message": "일시중지됨" },
+  "statusVerifying": { "message": "확인 중…" },
+  "statusDeleted": { "message": "삭제됨" },
+  "statusCompleted": { "message": "완료됨" },
+  "statusFailed": { "message": "실패함" },
+  "statusDownloading": { "message": "다운로드 중…" },
+
+  "etaSeconds": {
+    "message": "$SECONDS$초 남음",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "$MINUTES$분 남음",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "$HOURS$시간 남음",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "$HOURS$시간 $MINUTES$분 남음",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/초",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "브라우저 데이터" },
+  "hostData": { "message": "데이터 URI" },
+  "sourceFallback": { "message": "출처" },
+
+  "tooltipCopyUrl": {
+    "message": "클릭하여 다운로드 링크 복사:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "출처 페이지: $REFERRER$\n• 클릭: 출처 링크 복사\n• Shift+클릭: 페이지 열기",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "더 보기 ($COUNT$개 남음)",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "+$COUNT$개 더 있음 — 전체 기록 보기",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$개 항목",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$개 항목 • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "취소됨" },
+  "errUserShutdown": { "message": "종료로 인해 중단됨" },
+  "errNetworkFailed": { "message": "네트워크 오류" },
+  "errNetworkTimeout": { "message": "네트워크 시간 초과" },
+  "errNetworkDisconnected": { "message": "연결 끊김" },
+  "errNetworkServerDown": { "message": "서버에 연결할 수 없음" },
+  "errServerFailed": { "message": "서버 오류" },
+  "errServerNoRange": { "message": "이어받기 불가" },
+  "errServerBadContent": { "message": "파일을 찾을 수 없음" },
+  "errServerUnauthorized": { "message": "인증 필요" },
+  "errServerForbidden": { "message": "접근 금지됨" },
+  "errFileNoSpace": { "message": "디스크 공간 부족" },
+  "errFileAccessDenied": { "message": "접근 거부됨" },
+  "errFileBlocked": { "message": "Chrome에서 차단됨" },
+  "errFileSecurityCheckFailed": { "message": "보안 검사 실패" },
+  "errFileVirusInfected": { "message": "바이러스 감지됨" },
+
+  "dialogCancel": { "message": "취소" },
+  "dialogDeleteTitle": { "message": "디스크에서 파일을 삭제할까요?" },
+  "dialogDeleteBody": {
+    "message": "\"$NAME$\" 파일이 컴퓨터에서 영구적으로 삭제됩니다.",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "삭제" },
+  "dialogCleanAllTitle": { "message": "전체 다운로드 기록을 지울까요?" },
+  "dialogCleanAllBody": {
+    "message": "완료 및 실패한 모든 기록($COUNT$개)이 목록에서 제거됩니다. 컴퓨터의 실제 파일은 삭제되지 않습니다.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "모두 지우기" },
+  "dialogCancelAllTitle": { "message": "진행 중인 다운로드를 모두 취소할까요?" },
+  "dialogCancelAllBody": {
+    "message": "진행 중인 다운로드 $COUNT$개가 취소됩니다.",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "모두 취소" },
+
+  "settingsTitle": { "message": "다운로드 설정" },
+  "settingHideNativeTitle": { "message": "Chrome 기본 다운로드 풍선 숨기기" },
+  "settingHideNativeDesc": { "message": "이 다운로드 관리자만 사용합니다" },
+  "settingOpenPopupOnCompleteTitle": { "message": "다운로드 완료 시 팝업 자동 열기" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Chrome 창이 활성화되어 있을 때 자동으로 엽니다" },
+  "settingShowBadgeTitle": { "message": "툴바 아이콘에 진행률 표시" },
+  "settingShowBadgeDesc": { "message": "다운로드 중 실시간 퍼센트를 표시합니다" },
+  "settingNotifyCompleteTitle": { "message": "다운로드 완료 시 알림 표시" },
+  "settingNotifyCompleteDesc": { "message": "데스크톱 알림을 보냅니다" },
+  "settingNotifyErrorTitle": { "message": "오류 및 보안 경고 시 알림 표시" },
+  "settingNotifyErrorDesc": { "message": "다운로드 실패 또는 확인이 필요할 때 알립니다" },
+  "settingRedirectDownloadsTitle": { "message": "Ctrl+J (chrome://downloads)를 여기로 연결" },
+  "settingRedirectDownloadsDesc": { "message": "선택적 탭 권한으로 기본 다운로드 페이지를 대체합니다" },
+  "settingThemeTitle": { "message": "테마" },
+  "settingThemeDesc": { "message": "Chrome 테마와 자동으로 일치합니다" },
+  "themeSystem": { "message": "기기 / Chrome 기본값" },
+  "themeDark": { "message": "어둡게" },
+  "themeLight": { "message": "밝게" },
+  "settingShortcutsTitle": { "message": "키보드 단축키" },
+  "settingShortcutsDesc": { "message": "팝업: Alt+J • 전체 탭: Alt+Shift+J" },
+  "btnShortcuts": { "message": "단축키" },
+
+  "toastNoLink": { "message": "복사할 링크가 없습니다" },
+  "toastUrlCopied": { "message": "다운로드 링크를 복사했습니다" },
+  "toastDirectUrlCopied": { "message": "리디렉션 링크를 복사했습니다" },
+  "toastUrlsCopiedCount": {
+    "message": "링크 $COUNT$개를 클립보드에 복사했습니다",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "출처 페이지 링크를 복사했습니다" },
+  "toastPathCopied": { "message": "파일 경로를 복사했습니다" },
+  "toastTempLinkRetry": { "message": "임시 링크는 다시 다운로드할 수 없습니다" },
+  "toastDownloadRestarted": { "message": "다운로드를 다시 시작했습니다" },
+  "toastDownloadFailed": { "message": "다운로드를 시작할 수 없습니다" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$개 다운로드가 시작되었습니다",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$개 시작됨, $FAILED$개 실패",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "파일 이름에 잘못된 문자가 포함되어 있습니다" },
+  "toastInvalidUrl": { "message": "올바르지 않은 URL입니다" },
+  "toastFileDeleteFailed": { "message": "파일을 삭제할 수 없습니다 (사용 중일 수 있음)" },
+  "toastFileDeleted": { "message": "디스크에서 파일을 삭제했습니다" },
+  "toastOpenFileFailed": { "message": "파일을 열 수 없습니다 (이동되었거나 삭제됨)" },
+  "toastEraseFailed": { "message": "진행 중인 다운로드는 목록에서 제거할 수 없습니다" },
+  "toastCleanedCount": {
+    "message": "$COUNT$개 항목을 목록에서 지웠습니다",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "지울 항목이 없습니다" },
+  "toastExported": {
+    "message": "$COUNT$개 항목을 내보냈습니다",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "내보낼 항목이 없습니다" },
+  "toastPausedAll": { "message": "진행 중인 다운로드를 모두 일시중지했습니다" },
+  "toastResumedAll": { "message": "일시중지된 다운로드를 모두 재개했습니다" },
+  "toastCanceledAll": { "message": "진행 중인 다운로드를 모두 취소했습니다" },
+  "toastTabsPermissionDenied": { "message": "탭 권한이 허용되지 않았습니다" },
+  "toastSelectItemLabel": { "message": "항목 선택" }
+}

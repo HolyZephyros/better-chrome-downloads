@@ -1,0 +1,281 @@
+{
+  "extName": { "message": "ダウンロード" },
+  "extShortName": { "message": "ダウンロード" },
+  "extDescription": { "message": "Chrome Material 3 準拠の高機能ダウンロードマネージャー。ワンクリックURLコピー、スマートフィルター、完全な操作に対応。" },
+  "actionDefaultTitle": { "message": "ダウンロード (Alt+J)" },
+  "cmdOpenPopup": { "message": "最近のダウンロードポップアップを開く" },
+  "cmdOpenFullManager": { "message": "すべてのダウンロード履歴をタブで開く" },
+
+  "ctxDownloadLink": { "message": "リンクをダウンロード" },
+  "ctxOpenFullManager": { "message": "すべてのダウンロード履歴を表示" },
+  "ctxOpenDefaultFolder": { "message": "ダウンロードフォルダを開く" },
+
+  "notifCompleteTitle": { "message": "ダウンロード完了" },
+  "notifFailedTitle": { "message": "ダウンロード失敗" },
+  "notifDangerTitle": { "message": "セキュリティ警告" },
+  "notifDangerBody": {
+    "message": "$NAME$ — 確認が必要です",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "defaultFileName": { "message": "ダウンロードファイル" },
+
+  "popupTitle": { "message": "最近のダウンロード" },
+  "tabTitle": { "message": "ダウンロード" },
+  "btnSearchFilterTitle": { "message": "検索とフィルター" },
+  "btnNewDownloadTitle": { "message": "URLから新規ダウンロードを開始" },
+  "btnNewDownload": { "message": "新規ダウンロード" },
+  "btnMoreActionsTitle": { "message": "その他の操作" },
+  "btnCloseTitle": { "message": "閉じる" },
+  "btnOpenFolderTitle": { "message": "ダウンロードフォルダを開く" },
+  "btnClearSearchTitle": { "message": "検索をクリア" },
+  "searchPlaceholder": { "message": "ダウンロードを検索" },
+  "btnShowAllHistory": { "message": "すべてのダウンロード履歴を表示" },
+  "btnSelectModeTitle": { "message": "複数選択" },
+
+  "activeCountSingle": { "message": "1 件のダウンロードが進行中" },
+  "activeCountMulti": {
+    "message": "$COUNT$ 件のダウンロードが進行中",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnPauseAll": { "message": "すべて一時停止" },
+  "btnResumeAll": { "message": "すべて再開" },
+  "btnCancelAll": { "message": "すべてキャンセル" },
+
+  "catAll": { "message": "すべて" },
+  "catActive": { "message": "進行中" },
+  "catFailed": { "message": "失敗" },
+  "catMissing": { "message": "削除済み" },
+  "catArchive": { "message": "圧縮" },
+  "catApp": { "message": "アプリ" },
+  "catMedia": { "message": "メディア" },
+  "catImage": { "message": "画像" },
+  "catDoc": { "message": "ドキュメント" },
+  "catOther": { "message": "その他" },
+
+  "sortLabel": { "message": "並び替え" },
+  "sortDateDesc": { "message": "新しい順" },
+  "sortDateAsc": { "message": "古い順" },
+  "sortSizeDesc": { "message": "サイズが大きい順" },
+  "sortSizeAsc": { "message": "サイズが小さい順" },
+  "sortNameAsc": { "message": "名前順 (A–Z)" },
+
+  "selectedCount": {
+    "message": "$COUNT$ 件を選択中",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "btnSelectAll": { "message": "すべて選択" },
+  "btnClearSelection": { "message": "選択解除" },
+  "btnCopySelectedLinks": { "message": "リンクをコピー" },
+  "btnRemoveSelected": { "message": "リストから削除" },
+  "btnExportSelected": { "message": "エクスポート" },
+
+  "newDlHeading": { "message": "URLからダウンロード" },
+  "newDlUrlsPlaceholder": { "message": "https://example.com/file.zip（1行に1つのURL）" },
+  "newDlFilenamePlaceholder": { "message": "任意のファイル名（単一URLのみ）" },
+  "newDlFilenameDisabledMulti": { "message": "複数URLの場合はファイル名が自動設定されます" },
+  "btnStartDownload": { "message": "ダウンロード" },
+
+  "menuOpenFolder": { "message": "ダウンロードフォルダを開く" },
+  "menuToggleSelect": { "message": "複数選択" },
+  "menuExitSelect": { "message": "複数選択を終了" },
+  "menuExportUrls": { "message": "リンクを書き出す (.txt)" },
+  "menuExportCsv": { "message": "履歴を書き出す (.csv)" },
+  "menuCleanCompleted": { "message": "完了済みをリストから削除" },
+  "menuCleanMissing": { "message": "削除済みファイルをクリア" },
+  "menuCleanFailed": { "message": "キャンセル・失敗をクリア" },
+  "menuCleanAll": { "message": "すべてクリア" },
+  "menuSettings": { "message": "設定" },
+
+  "itemPause": { "message": "一時停止" },
+  "itemResume": { "message": "再開" },
+  "itemCancel": { "message": "キャンセル" },
+  "itemKeepDanger": { "message": "危険なファイルを保存" },
+  "itemKeepShort": { "message": "保存" },
+  "itemDiscardShort": { "message": "破棄" },
+  "itemOpenFile": { "message": "ファイルを開く" },
+  "itemShowFolder": { "message": "フォルダで表示" },
+  "itemCopyUrl": { "message": "ダウンロードリンクをコピー" },
+  "itemCopyDirectUrl": { "message": "リダイレクト先リンク (CDN) をコピー" },
+  "itemCopyReferrer": { "message": "参照元ページリンクをコピー" },
+  "itemOpenReferrer": { "message": "参照元ページを新しいタブで開く" },
+  "itemCopyPath": { "message": "ファイルパスをコピー" },
+  "itemRetry": { "message": "再ダウンロード" },
+  "itemErase": { "message": "リストから削除" },
+  "itemDeleteDisk": { "message": "ディスクからファイルを削除" },
+
+  "emptyDefault": { "message": "ダウンロードしたファイルがここに表示されます" },
+  "emptyFiltered": { "message": "条件に一致するダウンロードはありません" },
+  "groupInProgress": { "message": "進行中" },
+  "groupToday": { "message": "今日" },
+  "groupYesterday": { "message": "昨日" },
+  "groupOlder": { "message": "それ以前" },
+
+  "statusScanning": { "message": "セキュリティスキャン中…" },
+  "statusActionRequired": { "message": "未確認または危険な可能性のあるファイル" },
+  "statusBlocked": { "message": "セキュリティ上の理由でブロックされました" },
+  "statusPaused": { "message": "一時停止中" },
+  "statusVerifying": { "message": "検証中…" },
+  "statusDeleted": { "message": "削除済み" },
+  "statusCompleted": { "message": "完了" },
+  "statusFailed": { "message": "失敗" },
+  "statusDownloading": { "message": "ダウンロード中…" },
+
+  "etaSeconds": {
+    "message": "残り $SECONDS$ 秒",
+    "placeholders": { "seconds": { "content": "$1" } }
+  },
+  "etaMinutes": {
+    "message": "残り $MINUTES$ 分",
+    "placeholders": { "minutes": { "content": "$1" } }
+  },
+  "etaHours": {
+    "message": "残り $HOURS$ 時間",
+    "placeholders": { "hours": { "content": "$1" } }
+  },
+  "etaHoursMinutes": {
+    "message": "残り $HOURS$ 時間 $MINUTES$ 分",
+    "placeholders": {
+      "hours": { "content": "$1" },
+      "minutes": { "content": "$2" }
+    }
+  },
+  "speedPerSec": {
+    "message": "$SPEED$/秒",
+    "placeholders": { "speed": { "content": "$1" } }
+  },
+  "hostBlob": { "message": "ブラウザデータ" },
+  "hostData": { "message": "データURI" },
+  "sourceFallback": { "message": "参照元" },
+
+  "tooltipCopyUrl": {
+    "message": "クリックしてダウンロードリンクをコピー:\n$URL$",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "tooltipReferrer": {
+    "message": "参照元ページ: $REFERRER$\n• クリック: リンクをコピー\n• Shift+クリック: ページを開く",
+    "placeholders": { "referrer": { "content": "$1" } }
+  },
+  "loadMoreBtn": {
+    "message": "さらに表示（残り $COUNT$ 件）",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "popupMoreHint": {
+    "message": "他 $COUNT$ 件 — すべての履歴を表示",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStats": {
+    "message": "$COUNT$ 件",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "summaryStatsWithSize": {
+    "message": "$COUNT$ 件 • $SIZE$",
+    "placeholders": {
+      "count": { "content": "$1" },
+      "size": { "content": "$2" }
+    }
+  },
+
+  "errUserCanceled": { "message": "キャンセル済み" },
+  "errUserShutdown": { "message": "終了により中断" },
+  "errNetworkFailed": { "message": "ネットワークエラー" },
+  "errNetworkTimeout": { "message": "タイムアウト" },
+  "errNetworkDisconnected": { "message": "接続が切断されました" },
+  "errNetworkServerDown": { "message": "サーバーに接続できません" },
+  "errServerFailed": { "message": "サーバーエラー" },
+  "errServerNoRange": { "message": "再開できません" },
+  "errServerBadContent": { "message": "ファイルが見つかりません" },
+  "errServerUnauthorized": { "message": "認証が必要です" },
+  "errServerForbidden": { "message": "アクセスが拒否されました" },
+  "errFileNoSpace": { "message": "ディスク容量が不足しています" },
+  "errFileAccessDenied": { "message": "アクセスが拒否されました" },
+  "errFileBlocked": { "message": "Chromeによりブロックされました" },
+  "errFileSecurityCheckFailed": { "message": "セキュリティチェック失敗" },
+  "errFileVirusInfected": { "message": "ウイルスが検出されました" },
+
+  "dialogCancel": { "message": "キャンセル" },
+  "dialogDeleteTitle": { "message": "ディスクからファイルを削除しますか？" },
+  "dialogDeleteBody": {
+    "message": "「$NAME$」はパソコンから完全に削除されます。",
+    "placeholders": { "name": { "content": "$1" } }
+  },
+  "dialogDeleteConfirm": { "message": "削除" },
+  "dialogCleanAllTitle": { "message": "ダウンロード履歴をすべてクリアしますか？" },
+  "dialogCleanAllBody": {
+    "message": "完了および失敗したすべての履歴（$COUNT$ 件）をリストから削除します。ディスク上のファイルは削除されません。",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCleanAllConfirm": { "message": "すべてクリア" },
+  "dialogCancelAllTitle": { "message": "進行中のダウンロードをすべてキャンセルしますか？" },
+  "dialogCancelAllBody": {
+    "message": "進行中の $COUNT$ 件のダウンロードをキャンセルします。",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "dialogCancelAllConfirm": { "message": "すべてキャンセル" },
+
+  "settingsTitle": { "message": "ダウンロード設定" },
+  "settingHideNativeTitle": { "message": "Chromeの標準ダウンロード吹き出しを非表示" },
+  "settingHideNativeDesc": { "message": "この拡張機能のみを使用します" },
+  "settingOpenPopupOnCompleteTitle": { "message": "ダウンロード完了時に自動でポップアップを開く" },
+  "settingOpenPopupOnCompleteDesc": { "message": "Chromeがアクティブなときに自動で開きます" },
+  "settingShowBadgeTitle": { "message": "ツールバーアイコンに進捗率を表示" },
+  "settingShowBadgeDesc": { "message": "ダウンロード中にリアルタイムの％を表示します" },
+  "settingNotifyCompleteTitle": { "message": "ダウンロード完了時に通知する" },
+  "settingNotifyCompleteDesc": { "message": "デスクトップ通知を送信します" },
+  "settingNotifyErrorTitle": { "message": "エラーやセキュリティ警告時に通知する" },
+  "settingNotifyErrorDesc": { "message": "失敗または確認が必要な場合に通知します" },
+  "settingRedirectDownloadsTitle": { "message": "Ctrl+J (chrome://downloads) をここにリダイレクト" },
+  "settingRedirectDownloadsDesc": { "message": "任意のタブ権限を使用して標準ページを置き換えます" },
+  "settingThemeTitle": { "message": "外観" },
+  "settingThemeDesc": { "message": "Chromeのテーマに自動で合わせます" },
+  "themeSystem": { "message": "デバイス / Chrome の既定" },
+  "themeDark": { "message": "ダーク" },
+  "themeLight": { "message": "ライト" },
+  "settingShortcutsTitle": { "message": "キーボードショートカット" },
+  "settingShortcutsDesc": { "message": "ポップアップ: Alt+J • 全画面タブ: Alt+Shift+J" },
+  "btnShortcuts": { "message": "ショートカット" },
+
+  "toastNoLink": { "message": "コピーするリンクがありません" },
+  "toastUrlCopied": { "message": "ダウンロードリンクをコピーしました" },
+  "toastDirectUrlCopied": { "message": "リダイレクト先リンクをコピーしました" },
+  "toastUrlsCopiedCount": {
+    "message": "$COUNT$ 件のリンクをコピーしました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastReferrerCopied": { "message": "参照元ページリンクをコピーしました" },
+  "toastPathCopied": { "message": "ファイルパスをコピーしました" },
+  "toastTempLinkRetry": { "message": "一時リンクは再ダウンロードできません" },
+  "toastDownloadRestarted": { "message": "ダウンロードを再開しました" },
+  "toastDownloadFailed": { "message": "ダウンロードを開始できませんでした" },
+  "toastDownloadsStarted": {
+    "message": "$COUNT$ 件のダウンロードを開始しました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastDownloadsPartial": {
+    "message": "$STARTED$ 件開始、$FAILED$ 件失敗",
+    "placeholders": {
+      "started": { "content": "$1" },
+      "failed": { "content": "$2" }
+    }
+  },
+  "toastInvalidFilename": { "message": "ファイル名に使用できない文字が含まれています" },
+  "toastInvalidUrl": { "message": "無効なURLです" },
+  "toastFileDeleteFailed": { "message": "ファイルを削除できませんでした（使用中の可能性があります）" },
+  "toastFileDeleted": { "message": "ファイルをディスクから削除しました" },
+  "toastOpenFileFailed": { "message": "ファイルを開けませんでした（移動または削除された可能性があります）" },
+  "toastEraseFailed": { "message": "進行中のダウンロードはリストから削除できません" },
+  "toastCleanedCount": {
+    "message": "$COUNT$ 件をリストから削除しました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToClean": { "message": "クリアする項目がありません" },
+  "toastExported": {
+    "message": "$COUNT$ 件をエクスポートしました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "toastNothingToExport": { "message": "エクスポートする項目がありません" },
+  "toastPausedAll": { "message": "進行中のダウンロードを一時停止しました" },
+  "toastResumedAll": { "message": "一時停止中のダウンロードを再開しました" },
+  "toastCanceledAll": { "message": "進行中のダウンロードをキャンセルしました" },
+  "toastTabsPermissionDenied": { "message": "タブの権限が許可されませんでした" },
+  "toastSelectItemLabel": { "message": "項目を選択" }
+}
